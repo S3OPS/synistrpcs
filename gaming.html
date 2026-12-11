@@ -20,6 +20,8 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "SYNISTR PCs",
+  "url": "https://synistrpcs.com",
+  "telephone": "+1-254-324-6226",
   "alternateName": "Synistrpcs",
   "description": "One-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front. Cleanup, virus removal, new PC setup, photo backup, custom gaming builds, and Windows upgrades and license keys.",
   "email": "Synistrpcs@gmail.com",
@@ -294,6 +296,7 @@
     margin-bottom: 26px;
   }
   .hero h1 {
+    font-family: 'Orbitron', 'Inter', sans-serif;
     font-size: clamp(40px, 8.5vw, 76px);
     font-weight: 900;
     letter-spacing: 0.03em;
@@ -557,6 +560,13 @@
   }
   .email-btn:hover { background: #5cff9c; }
   .email-btn:active { transform: translateY(1px); }
+  .nav-mobile-actions { display: none; }
+  .card-cta { margin-top: 14px; }
+  .card-cta a { color: var(--green); font-weight: 700; text-decoration: none; }
+  .card-cta a:hover { text-decoration: underline; }
+  .email-btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
+  .email-btn.ghost:hover { border-color: var(--green-dim); color: var(--green); background: transparent; }
+
   .contact-tips { list-style: none; color: var(--muted); font-size: 15px; }
   .contact-tips li { padding: 3px 0; }
   .contact-tips li::before { content: "—"; color: var(--green); margin-right: 8px; }
@@ -580,10 +590,16 @@
 
   /* ---------- Mobile ---------- */
   @media (max-width: 720px) {
-    html { scroll-padding-top: 208px; }
+    html { scroll-padding-top: 84px; }
     .nav-inner { padding-top: 12px; padding-bottom: 10px; gap: 9px; }
-    .nav-links { order: 3; width: 100%; margin-left: 0; flex-wrap: wrap; justify-content: center; row-gap: 8px; padding-bottom: 2px; }
-    .nav-links a { white-space: nowrap; padding: 9px 13px; }
+    .nav-inner { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 10px 14px; gap: 8px; }
+    .nav-mobile-actions { display: flex; gap: 10px; align-items: center; order: 2; }
+    .brand { order: 1; }
+    .nav-call-mobile { background: var(--green); color: #04140a; font-weight: 800; padding: 9px 16px; border-radius: 999px; text-decoration: none; font-size: 15px; }
+    .nav-toggle { background: transparent; border: 1px solid var(--line); color: var(--text); font-size: 19px; line-height: 1; border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+    .nav-links { order: 3; display: none; flex-direction: column; align-items: stretch; width: 100%; margin-left: 0; gap: 6px; padding: 8px 0 6px; }
+    .nav-links.open { display: flex; }
+    .nav-links a { text-align: center; padding: 12px; white-space: normal; }
 
     .hero { padding: 52px 18px 48px; }
     .hero-offer { padding: 14px 18px; }
@@ -597,6 +613,13 @@
     .hero-actions { flex-direction: column; }
   }
 </style>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SYNISTR PCs">
+  <meta property="og:title" content="Gaming PCs | SYNISTR PCs — Builds, Advice &amp; Benchmarks, Whitney TX">
+  <meta property="og:description" content="SYNISTR PCs — one-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front: Speed Rescue $139, New PC Zero Pain $159, Never Lose Your Photos $99. Evenings and weekends. Email Synistrpcs@gmail.com.">
+  <meta property="og:url" content="https://synistrpcs.com/gaming.html">
+  <meta property="og:image" content="https://synistrpcs.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body id="top">
 
@@ -608,6 +631,7 @@
 <nav class="top-nav" aria-label="Primary">
   <div class="nav-inner">
     <a class="brand" href="index.html"><img class="wm-img wm-nav" src="synistr-wordmark.png" alt="SYNISTR PCs"></a>
+    <div class="nav-mobile-actions"><a class="nav-call-mobile" href="tel:+12543246226">Call</a><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button></div>
     <div class="nav-links">
       <a href="index.html#services">Services</a>
       <a href="index.html#about">About</a>
@@ -641,6 +665,8 @@
           <li>Drivers, updates, and your game launchers installed</li>
           <li><strong>Setup and handover included</strong> — we power it on together</li>
         </ul>
+      
+        <p class="card-cta"><a href="index.html#contact" data-service="Custom Computer Build">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -652,6 +678,8 @@
           <li>Parts checked against each other — no compatibility surprises</li>
           <li><strong>Free if the build goes ahead</strong> — the $49 comes off the build price</li>
         </ul>
+      
+        <p class="card-cta"><a href="index.html#contact" data-service="Component Advisor">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -663,6 +691,8 @@
           <li>Straight talk on which listings are good value and which aren't</li>
           <li><strong>Free if you then book a setup with me</strong> — the $49 is credited</li>
         </ul>
+      
+        <p class="card-cta"><a href="index.html#contact" data-service="Computer Purchasing Advisor">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -674,6 +704,8 @@
           <li>Settings tune to get the most out of the hardware you have</li>
           <li><strong>Written results</strong> of what your rig actually does, in plain words</li>
         </ul>
+      
+        <p class="card-cta"><a href="index.html#contact" data-service="Gaming Benchmarking">Ask about this &#8594;</a></p>
       </article>
     </div>
   </div>
@@ -685,7 +717,7 @@
       <h2>Get in touch</h2>
       <p>Call or text, or email — I read and reply in the evening, after my day job, usually the same evening.</p>
       <a class="email-btn" href="tel:+12543246226">(254) 324-6226</a>
-      <a class="email-btn" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
+      <a class="email-btn ghost" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
     </div>
   </div>
 </section>
@@ -705,5 +737,35 @@
   <div class="foot-fine">One-man shop — evenings &amp; weekends. Flat prices agreed up front, every job.</div>
 </footer>
 
+
+<script>
+document.querySelectorAll('[data-service]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    try { localStorage.setItem('synistrService', a.getAttribute('data-service')); } catch (e) {}
+    var ta = document.querySelector('.cform textarea[name="message"]');
+    if (ta && !ta.value) { ta.value = "Hi Pablo \u2014 I'm asking about " + a.getAttribute('data-service') + ". "; }
+  });
+});
+(function () {
+  var svc = null;
+  try { svc = localStorage.getItem('synistrService'); } catch (e) {}
+  if (svc) {
+    var ta = document.querySelector('.cform textarea[name="message"]');
+    if (ta && !ta.value) { ta.value = "Hi Pablo \u2014 I'm asking about " + svc + ". "; }
+    try { localStorage.removeItem('synistrService'); } catch (e) {}
+  }
+  var btn = document.querySelector('.nav-toggle');
+  var links = document.querySelector('.nav-links');
+  if (btn && links) {
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { links.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  }
+})();
+</script>
 </body>
 </html>

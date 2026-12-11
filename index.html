@@ -20,6 +20,8 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "SYNISTR PCs",
+  "url": "https://synistrpcs.com",
+  "telephone": "+1-254-324-6226",
   "alternateName": "Synistrpcs",
   "description": "One-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front. Cleanup, virus removal, new PC setup, photo backup, custom gaming builds, and Windows upgrades and license keys.",
   "email": "Synistrpcs@gmail.com",
@@ -293,6 +295,7 @@
     margin-bottom: 26px;
   }
   .hero h1 {
+    font-family: 'Orbitron', 'Inter', sans-serif;
     font-size: clamp(40px, 8.5vw, 76px);
     font-weight: 900;
     letter-spacing: 0.03em;
@@ -312,6 +315,7 @@
   .hero-tagline strong { color: var(--text); font-weight: 600; }
   .hero-human { margin-top: 12px; color: var(--muted); font-size: 16.5px; }
   .hero-human strong { color: var(--green); }
+  .offer-spots { margin-top: 8px; font-weight: 800; color: var(--green); letter-spacing: 0.02em; }
   .hero-offer {
     display: inline-flex;
     align-items: center;
@@ -568,6 +572,13 @@
   }
   .email-btn:hover { background: #5cff9c; }
   .email-btn:active { transform: translateY(1px); }
+  .nav-mobile-actions { display: none; }
+  .card-cta { margin-top: 14px; }
+  .card-cta a { color: var(--green); font-weight: 700; text-decoration: none; }
+  .card-cta a:hover { text-decoration: underline; }
+  .email-btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
+  .email-btn.ghost:hover { border-color: var(--green-dim); color: var(--green); background: transparent; }
+
   .contact-tips { list-style: none; color: var(--muted); font-size: 15px; }
   .contact-tips li { padding: 3px 0; }
   .contact-tips li::before { content: "—"; color: var(--green); margin-right: 8px; }
@@ -591,10 +602,16 @@
 
   /* ---------- Mobile ---------- */
   @media (max-width: 720px) {
-    html { scroll-padding-top: 208px; }
+    html { scroll-padding-top: 84px; }
     .nav-inner { padding-top: 12px; padding-bottom: 10px; gap: 9px; }
-    .nav-links { order: 3; width: 100%; margin-left: 0; flex-wrap: wrap; justify-content: center; row-gap: 8px; padding-bottom: 2px; }
-    .nav-links a { white-space: nowrap; padding: 9px 13px; }
+    .nav-inner { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 10px 14px; gap: 8px; }
+    .nav-mobile-actions { display: flex; gap: 10px; align-items: center; order: 2; }
+    .brand { order: 1; }
+    .nav-call-mobile { background: var(--green); color: #04140a; font-weight: 800; padding: 9px 16px; border-radius: 999px; text-decoration: none; font-size: 15px; }
+    .nav-toggle { background: transparent; border: 1px solid var(--line); color: var(--text); font-size: 19px; line-height: 1; border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+    .nav-links { order: 3; display: none; flex-direction: column; align-items: stretch; width: 100%; margin-left: 0; gap: 6px; padding: 8px 0 6px; }
+    .nav-links.open { display: flex; }
+    .nav-links a { text-align: center; padding: 12px; white-space: normal; }
 
     .hero { padding: 52px 18px 48px; }
     .hero-logo { width: 76px; height: 76px; margin-bottom: 12px; }
@@ -612,6 +629,13 @@
     .hero-actions a:last-child { grid-column: 1 / -1; }
   }
 </style>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SYNISTR PCs">
+  <meta property="og:title" content="SYNISTR PCs | Computer Repair in Whitney &amp; Hillsboro, TX — Flat Prices">
+  <meta property="og:description" content="SYNISTR PCs — one-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front: Speed Rescue $139, New PC Zero Pain $159, Never Lose Your Photos $99. Evenings and weekends. Email Synistrpcs@gmail.com.">
+  <meta property="og:url" content="https://synistrpcs.com/">
+  <meta property="og:image" content="https://synistrpcs.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body id="top">
 
@@ -623,6 +647,7 @@
 <nav class="top-nav" aria-label="Primary">
   <div class="nav-inner">
     <a class="brand" href="#top"><img class="wm-img wm-nav" src="synistr-wordmark.png" alt="SYNISTR PCs"></a>
+    <div class="nav-mobile-actions"><a class="nav-call-mobile" href="tel:+12543246226">Call</a><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button></div>
     <div class="nav-links">
       <a href="#services">Services</a>
       <a href="#about">About</a>
@@ -645,7 +670,7 @@
 
   <div class="hero-offer">
     <div class="offer-price">$89</div>
-    <div class="offer-text"><strong>Speed Rescue launch special</strong>First 5 customers: $89 flat for the full job — regular price $139.</div>
+    <div class="offer-text"><strong>Speed Rescue launch special</strong>First 5 customers: $89 flat for the full job — regular price $139.<div class="offer-spots">5 of 5 launch spots open</div></div>
   </div>
 
   <div class="hero-actions">
@@ -687,6 +712,8 @@
           <li>Want it faster still? An <strong>SSD drive swap is a +$50 add-on</strong> — I send you the exact drive to buy, you order it, I fit it and move everything onto it</li>
           <li>Your photos, files, and programs stay right where they are — <strong>nothing gets wiped</strong></li>
         </ul>
+      
+        <p class="card-cta"><a href="#contact" data-service="Speed Rescue">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -700,6 +727,8 @@
           <li>We go through it together and <strong>prove it all works</strong> before I leave it with you</li>
           <li>Old computer wiped clean for safe hand-down or disposal, if you want it</li>
         </ul>
+      
+        <p class="card-cta"><a href="#contact" data-service="New PC, Zero Pain">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -713,6 +742,8 @@
           <li>A plain-words card showing what is backed up, where, and how to check it</li>
           <li><strong>A check-in one year later</strong> to make sure it is still running</li>
         </ul>
+      
+        <p class="card-cta"><a href="#contact" data-service="Never Lose Your Photos">Ask about this &#8594;</a></p>
       </article>
     </div>
 
@@ -733,6 +764,8 @@
           <li>Clicking, not spinning, or physically dead = a specialist lab job — I'll say so straight, free, and point you the right way</li>
           <li><strong>Never promised:</strong> some drives are simply gone</li>
         </ul>
+      
+        <p class="card-cta"><a href="#contact" data-service="Data Recovery">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -745,6 +778,8 @@
           <li><strong>Owners only:</strong> the written drop-off receipt (your name, the machine, its serial number) is the proof step before anything opens</li>
           <li>The one hard limit, said up front: <strong>BitLocker-locked with no recovery key means starting over</strong> — nobody can open it, and I'll tell you before any charge</li>
         </ul>
+      
+        <p class="card-cta"><a href="#contact" data-service="Locked Out of Your Computer">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -757,6 +792,8 @@
           <li>Not worth fixing? I'll tell you that straight too — the $35 is all you pay</li>
           <li>Data recovery is different: <strong>that look is free</strong> — you only pay if your files come off</li>
         </ul>
+      
+        <p class="card-cta"><a href="#contact" data-service="Not Sure What's Wrong?">Ask about this &#8594;</a></p>
       </article>
     </div>
   </div>
@@ -778,6 +815,7 @@
         <div class="price">$79</div>
         <div class="per">flat labour</div>
         <small>If your machine needs a license key, the key is priced and agreed with you up front — no surprises.</small>
+        <p class="card-cta"><a href="#contact" data-service="Windows Upgrades &amp; Licenses">Ask about this &#8594;</a></p>
       </div>
     </div>
   </div>
@@ -963,7 +1001,7 @@
       <h2>Get in touch</h2>
       <p>Call or text, use the form, or email — I read and reply in the evening, after my day job, usually the same evening. The form lands straight in my inbox; if you email instead, these three things help:</p>
       <a class="email-btn" href="tel:+12543246226">(254) 324-6226</a>
-      <a class="email-btn" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
+      <a class="email-btn ghost" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
       <ul class="contact-tips">
         <li>Your name</li>
         <li>What the computer is doing wrong — your own words are fine</li>
@@ -1004,5 +1042,35 @@
   <div class="foot-fine">One-man shop — evenings &amp; weekends. Flat prices agreed up front, every job.</div>
 </footer>
 
+
+<script>
+document.querySelectorAll('[data-service]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    try { localStorage.setItem('synistrService', a.getAttribute('data-service')); } catch (e) {}
+    var ta = document.querySelector('.cform textarea[name="message"]');
+    if (ta && !ta.value) { ta.value = "Hi Pablo \u2014 I'm asking about " + a.getAttribute('data-service') + ". "; }
+  });
+});
+(function () {
+  var svc = null;
+  try { svc = localStorage.getItem('synistrService'); } catch (e) {}
+  if (svc) {
+    var ta = document.querySelector('.cform textarea[name="message"]');
+    if (ta && !ta.value) { ta.value = "Hi Pablo \u2014 I'm asking about " + svc + ". "; }
+    try { localStorage.removeItem('synistrService'); } catch (e) {}
+  }
+  var btn = document.querySelector('.nav-toggle');
+  var links = document.querySelector('.nav-links');
+  if (btn && links) {
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { links.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  }
+})();
+</script>
 </body>
 </html>
