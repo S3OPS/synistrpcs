@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Main Street Barber — Book Online | DEMO TEMPLATE</title>
+<meta name="description" content="Demo booking website template by SYNISTR PCs. Services, prices, and online booking for a local barber.">
+<style>
+  /* ============ BOOKING TEMPLATE — SYNISTR PCs ============
+     Client setup notes:
+     1. Change --accent to the client's brand colour. Everything follows.
+     2. Replace the demo business name, services, prices, hours, phone, town.
+     3. Booking widget: paste the client's Square Appointments or Calendly
+        embed code where marked in the BOOKING section. Their account,
+        their name, their card on file — never the builder's.
+     4. No online store, no card payments on the page itself — the booking
+        service handles reminders, no-show settings, and deposits.
+  ========================================================== */
+  :root{
+    --accent:#1f7a3d;          /* client brand colour */
+    --ink:#1c1e1c;
+    --paper:#faf8f4;
+    --card:#ffffff;
+    --muted:#5c605c;
+    --line:#e3ded2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.55}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  .demo-banner{background:#b3261e;color:#fff;text-align:center;font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;padding:8px 12px}
+  header{padding:44px 0 10px;text-align:center}
+  header .kicker{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  header h1{font-size:44px;line-height:1.1;margin:10px 0 6px}
+  header p{color:var(--muted);font-size:18px}
+  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px}
+  .btn{font-family:Arial,sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:13px 26px;border-radius:8px;display:inline-block}
+  .btn-book{background:var(--accent);color:#fff}
+  .btn-call{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  section{padding:30px 0}
+  h2{font-size:28px;margin-bottom:6px}
+  .sub{color:var(--muted);margin-bottom:18px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+  .svc h3{font-size:20px}
+  .svc p{color:var(--muted);font-size:15px}
+  .svc .price{font-family:Arial,sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
+  .svc .price small{display:block;font-weight:400;color:var(--muted);font-size:13px;text-align:right}
+  .book-box{background:var(--card);border:2px dashed var(--accent);border-radius:12px;padding:34px 24px;text-align:center}
+  .book-box h3{font-size:22px;margin-bottom:8px}
+  .book-box p{color:var(--muted);max-width:520px;margin:0 auto 16px}
+  .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:620px){.info-grid{grid-template-columns:1fr}header h1{font-size:34px}}
+  .info{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .info h3{font-size:18px;margin-bottom:8px}
+  .info p,.info li{color:var(--muted);font-size:15px}
+  .info ul{list-style:none}
+  .info li{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px dotted var(--line)}
+  .info li:last-child{border-bottom:none}
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:22px 0 34px;text-align:center;color:var(--muted);font-size:14px}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">DEMO TEMPLATE — built by SYNISTR PCs. Demo business, demo prices. Not a live site.</div>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Whitney, Texas</div>
+    <h1>Main Street Barber</h1>
+    <p>Walk-ins welcome — or book your chair ahead and skip the wait.</p>
+    <div class="cta-row">
+      <a class="btn btn-book" href="#book">Book an Appointment</a>
+      <a class="btn btn-call" href="tel:+12540000000">Call (254) 000-0000</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services &amp; Prices</h2>
+    <p class="sub">Every cut includes a hot-towel finish. Prices are the price — no surprises at the till.</p>
+
+    <div class="svc"><div><h3>Haircut</h3><p>Consultation, cut, style, hot towel.</p></div><div class="price">$25<small>30 min</small></div></div>
+    <div class="svc"><div><h3>Haircut &amp; Beard Trim</h3><p>The full works — cut plus beard shaping and oil.</p></div><div class="price">$35<small>45 min</small></div></div>
+    <div class="svc"><div><h3>Beard Trim</h3><p>Shape, line-up, hot towel, beard oil.</p></div><div class="price">$15<small>20 min</small></div></div>
+    <div class="svc"><div><h3>Kids' Cut (12 &amp; under)</h3><p>Patient, unhurried — first-haircut certificates for the little ones.</p></div><div class="price">$18<small>30 min</small></div></div>
+    <div class="svc"><div><h3>Senior Cut (65+)</h3><p>Weekday mornings before noon.</p></div><div class="price">$20<small>30 min</small></div></div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <h2>Book Online</h2>
+    <p class="sub">Pick your service, pick your time — you'll get a text reminder the day before.</p>
+    <div class="book-box">
+      <!-- ================= BOOKING WIDGET SLOT =================
+           Paste the client's booking embed code here:
+           - Square Appointments: their booking widget embed, OR
+           - Calendly: their inline embed snippet.
+           The account belongs to the client (their name, their email,
+           their card). Deposit / no-show settings live in THEIR
+           booking account, not on this page.
+      ========================================================== -->
+      <h3>Booking widget goes here</h3>
+      <p>On the live site, this box holds the shop's booking calendar — services, available times, and instant confirmation with a text reminder.</p>
+      <a class="btn btn-book" href="tel:+12540000000">Or call to book: (254) 000-0000</a>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="info-grid">
+      <div class="info">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Tuesday – Friday</span><span>9 AM – 6 PM</span></li>
+          <li><span>Saturday</span><span>8 AM – 2 PM</span></li>
+          <li><span>Sunday – Monday</span><span>Closed</span></li>
+        </ul>
+      </div>
+      <div class="info">
+        <h3>Good to know</h3>
+        <p>Running late? Call and we'll hold your chair 10 minutes. Need to cancel? Cancel from the link in your confirmation text — no charge, no hard feelings. Cash and cards accepted.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Main Street Barber · 000 Main Street, Whitney, TX · (254) 000-0000<br>
+    Website built by <a href="#">SYNISTR PCs</a> — demo template, not a live business site.
+  </div>
+</footer>
+
+</body>
+</html>
