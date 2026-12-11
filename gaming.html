@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#05070a">
 
 <title>Gaming PCs | SYNISTR PCs — Builds, Advice &amp; Benchmarks, Whitney TX</title>
-<meta name="description" content="SYNISTR PCs — one-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front: Speed Rescue $139, New PC Zero Pain $159, Never Lose Your Photos $99. Evenings and weekends. Email Synistrpcs@gmail.com.">
+<meta name="description" content="Gaming PCs by SYNISTR PCs — custom builds $149 flat labor, parts advice $49, benchmarking $59. Whitney &amp; Hillsboro, Texas. You buy the parts, I build it right.">
 <meta name="robots" content="index, follow">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,7 +76,7 @@
       "@type": "Offer",
       "price": "149",
       "priceCurrency": "USD",
-      "itemOffered": { "@type": "Service", "name": "Custom Computer Build", "description": "Flat labour price. You buy the parts from the links I send; I build it, set it up, and hand it over ready to use." }
+      "itemOffered": { "@type": "Service", "name": "Custom Computer Build", "description": "Flat labor price. You buy the parts from the links I send; I build it, set it up, and hand it over ready to use." }
     },
     {
       "@type": "Offer",
@@ -100,7 +100,7 @@
       "@type": "Offer",
       "price": "79",
       "priceCurrency": "USD",
-      "itemOffered": { "@type": "Service", "name": "Windows Upgrades & Licenses", "description": "Upgrade an older Windows to the current version — $79 flat labour. License keys priced and agreed up front. Ask before you buy a key anywhere else, so you get the right, proper key." }
+      "itemOffered": { "@type": "Service", "name": "Windows Upgrades & Licenses", "description": "Upgrade an older Windows to the current version — $79 flat labor. License keys priced and agreed up front. Ask before you buy a key anywhere else, so you get the right, proper key." }
  },
     {
       "@type": "Offer",
@@ -172,7 +172,7 @@
   a { color: var(--green); }
   .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
 
-  h1, h2, h3, .brand, .price, .step-num {
+  .brand, .price, .step-num {
     font-family: 'Orbitron', 'Inter', sans-serif;
   }
 
@@ -566,6 +566,12 @@
   .card-cta a:hover { text-decoration: underline; }
   .email-btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
   .email-btn.ghost:hover { border-color: var(--green-dim); color: var(--green); background: transparent; }
+  .nav-links a.active { color: var(--green); border-color: var(--green-dim); }
+  .build-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .build-photos img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
+  @media (min-width: 721px) { .cards.two-col { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 720px) { .build-photos { grid-template-columns: 1fr; } }
+
 
   .contact-tips { list-style: none; color: var(--muted); font-size: 15px; }
   .contact-tips li { padding: 3px 0; }
@@ -600,6 +606,7 @@
     .nav-links { order: 3; display: none; flex-direction: column; align-items: stretch; width: 100%; margin-left: 0; gap: 6px; padding: 8px 0 6px; }
     .nav-links.open { display: flex; }
     .nav-links a { text-align: center; padding: 12px; white-space: normal; }
+    .wm-nav { height: 30px; }
 
     .hero { padding: 52px 18px 48px; }
     .hero-offer { padding: 14px 18px; }
@@ -616,7 +623,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SYNISTR PCs">
   <meta property="og:title" content="Gaming PCs | SYNISTR PCs — Builds, Advice &amp; Benchmarks, Whitney TX">
-  <meta property="og:description" content="SYNISTR PCs — one-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front: Speed Rescue $139, New PC Zero Pain $159, Never Lose Your Photos $99. Evenings and weekends. Email Synistrpcs@gmail.com.">
+  <meta property="og:description" content="Gaming PCs by SYNISTR PCs — custom builds $149 flat labor, parts advice $49, benchmarking $59. Whitney &amp; Hillsboro, Texas. You buy the parts, I build it right.">
   <meta property="og:url" content="https://synistrpcs.com/gaming.html">
   <meta property="og:image" content="https://synistrpcs.com/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -636,7 +643,7 @@
       <a href="index.html#services">Services</a>
       <a href="index.html#about">About</a>
       <a href="index.html#how-it-works">How It Works</a>
-      <a href="gaming.html">Gaming</a>
+      <a href="gaming.html" class="active">Gaming</a>
       <a href="websites.html">Websites</a>
       <a href="index.html#faq">FAQ</a>
       <a class="nav-cta" href="tel:+12543246226">(254) 324-6226</a>
@@ -650,14 +657,14 @@
   <div class="wrap">
     <div class="section-head">
       <div class="section-kicker">Gaming PCs</div>
-      <h2 class="section-title">Builds, advice &amp; benchmarks</h2>
+      <h1 class="section-title">Builds, advice &amp; benchmarks</h1>
       <p class="section-sub">Want a gaming rig built, help picking parts, or proof of what your current machine actually does? Same flat-price way of working — parts come from links I send you.</p>
     </div>
 
-    <div class="cards">
+    <div class="cards two-col">
       <article class="card">
         <h3>Custom Computer Build</h3>
-        <div class="price">$149 <small>flat labour</small></div>
+        <div class="price">$149 <small>flat labor</small></div>
         <p class="lead">A gaming PC built around your budget, assembled and handed over ready to play.</p>
         <ul>
           <li>I spec the parts and send you the links — <strong>you buy them, you hold the receipts</strong></li>
@@ -666,7 +673,7 @@
           <li><strong>Setup and handover included</strong> — we power it on together</li>
         </ul>
       
-        <p class="card-cta"><a href="index.html#contact" data-service="Custom Computer Build">Ask about this &#8594;</a></p>
+        <p class="card-cta"><a href="#contact" data-service="Custom Computer Build">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -679,7 +686,7 @@
           <li><strong>Free if the build goes ahead</strong> — the $49 comes off the build price</li>
         </ul>
       
-        <p class="card-cta"><a href="index.html#contact" data-service="Component Advisor">Ask about this &#8594;</a></p>
+        <p class="card-cta"><a href="#contact" data-service="Component Advisor">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -692,7 +699,7 @@
           <li><strong>Free if you then book a setup with me</strong> — the $49 is credited</li>
         </ul>
       
-        <p class="card-cta"><a href="index.html#contact" data-service="Computer Purchasing Advisor">Ask about this &#8594;</a></p>
+        <p class="card-cta"><a href="#contact" data-service="Computer Purchasing Advisor">Ask about this &#8594;</a></p>
       </article>
 
       <article class="card">
@@ -705,8 +712,23 @@
           <li><strong>Written results</strong> of what your rig actually does, in plain words</li>
         </ul>
       
-        <p class="card-cta"><a href="index.html#contact" data-service="Gaming Benchmarking">Ask about this &#8594;</a></p>
+        <p class="card-cta"><a href="#contact" data-service="Gaming Benchmarking">Ask about this &#8594;</a></p>
       </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-kicker">From the Bench</div>
+      <h2 class="section-title">Real builds, built here</h2>
+      <p class="section-sub">Two rigs off my own bench — a full green RGB build, and an AORUS board with an MSI card and a be quiet! cooler. Yours gets the same care.</p>
+    </div>
+    <div class="build-photos">
+      <img src="gaming-build-green.jpg" alt="Custom gaming PC build with green RGB fans" loading="lazy">
+      <img src="gaming-build-aorus.jpg" alt="Custom gaming PC build with AORUS motherboard and MSI graphics card" loading="lazy">
     </div>
   </div>
 </section>
@@ -718,6 +740,24 @@
       <p>Call or text, or email — I read and reply in the evening, after my day job, usually the same evening.</p>
       <a class="email-btn" href="tel:+12543246226">(254) 324-6226</a>
       <a class="email-btn ghost" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
+      <form class="cform" action="https://formsubmit.co/7ec82f0bb6e13c86da034615c5c9da90" method="POST" style="margin-top:26px; text-align:left;">
+        <input type="hidden" name="_subject" value="New gaming inquiry from the Synistrpcs website">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://synistrpcs.com/thanks.html">
+        <div class="frow">
+          <label>Your name
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>Phone or email
+            <input type="text" name="contact" required>
+          </label>
+        </div>
+        <label>Tell me about the build
+          <textarea name="message" rows="4" required placeholder="Your budget, the games you play, and the resolution you play at — or what your current rig is doing. Your own words are fine."></textarea>
+        </label>
+        <button class="email-btn" type="submit" style="border:none; cursor:pointer; font:inherit;">Send it over</button>
+        <p class="form-note">Goes straight to my inbox — no account, no spam list. Rather talk? The number above works too.</p>
+      </form>
     </div>
   </div>
 </section>

@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#05070a">
 
 <title>Website Building | SYNISTR PCs — Websites for Whitney &amp; Hillsboro Businesses</title>
-<meta name="description" content="SYNISTR PCs — one-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front: Speed Rescue $139, New PC Zero Pain $159, Never Lose Your Photos $99. Evenings and weekends. Email Synistrpcs@gmail.com.">
+<meta name="description" content="Website building by SYNISTR PCs — a real website for your local business, $499 flat, or $599 with online booking. You own the site and the domain. Whitney &amp; Hillsboro, Texas.">
 <meta name="robots" content="index, follow">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,7 +76,7 @@
       "@type": "Offer",
       "price": "149",
       "priceCurrency": "USD",
-      "itemOffered": { "@type": "Service", "name": "Custom Computer Build", "description": "Flat labour price. You buy the parts from the links I send; I build it, set it up, and hand it over ready to use." }
+      "itemOffered": { "@type": "Service", "name": "Custom Computer Build", "description": "Flat labor price. You buy the parts from the links I send; I build it, set it up, and hand it over ready to use." }
     },
     {
       "@type": "Offer",
@@ -100,7 +100,7 @@
       "@type": "Offer",
       "price": "79",
       "priceCurrency": "USD",
-      "itemOffered": { "@type": "Service", "name": "Windows Upgrades & Licenses", "description": "Upgrade an older Windows to the current version — $79 flat labour. License keys priced and agreed up front. Ask before you buy a key anywhere else, so you get the right, proper key." }
+      "itemOffered": { "@type": "Service", "name": "Windows Upgrades & Licenses", "description": "Upgrade an older Windows to the current version — $79 flat labor. License keys priced and agreed up front. Ask before you buy a key anywhere else, so you get the right, proper key." }
  },
     {
       "@type": "Offer",
@@ -578,6 +578,12 @@
   .card-cta a:hover { text-decoration: underline; }
   .email-btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
   .email-btn.ghost:hover { border-color: var(--green-dim); color: var(--green); background: transparent; }
+  .nav-links a.active { color: var(--green); border-color: var(--green-dim); }
+  .build-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .build-photos img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
+  @media (min-width: 721px) { .cards.two-col { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 720px) { .build-photos { grid-template-columns: 1fr; } }
+
 
   .contact-tips { list-style: none; color: var(--muted); font-size: 15px; }
   .contact-tips li { padding: 3px 0; }
@@ -612,6 +618,7 @@
     .nav-links { order: 3; display: none; flex-direction: column; align-items: stretch; width: 100%; margin-left: 0; gap: 6px; padding: 8px 0 6px; }
     .nav-links.open { display: flex; }
     .nav-links a { text-align: center; padding: 12px; white-space: normal; }
+    .wm-nav { height: 30px; }
 
     .hero { padding: 52px 18px 48px; }
     .hero-offer { padding: 14px 18px; }
@@ -628,7 +635,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SYNISTR PCs">
   <meta property="og:title" content="Website Building | SYNISTR PCs — Websites for Whitney &amp; Hillsboro Businesses">
-  <meta property="og:description" content="SYNISTR PCs — one-man computer repair for Whitney and Hillsboro home users. Flat prices agreed up front: Speed Rescue $139, New PC Zero Pain $159, Never Lose Your Photos $99. Evenings and weekends. Email Synistrpcs@gmail.com.">
+  <meta property="og:description" content="Website building by SYNISTR PCs — a real website for your local business, $499 flat, or $599 with online booking. You own the site and the domain. Whitney &amp; Hillsboro, Texas.">
   <meta property="og:url" content="https://synistrpcs.com/websites.html">
   <meta property="og:image" content="https://synistrpcs.com/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -649,7 +656,7 @@
       <a href="index.html#about">About</a>
       <a href="index.html#how-it-works">How It Works</a>
       <a href="gaming.html">Gaming</a>
-      <a href="websites.html">Websites</a>
+      <a href="websites.html" class="active">Websites</a>
       <a href="index.html#faq">FAQ</a>
       <a class="nav-cta" href="tel:+12543246226">(254) 324-6226</a>
     </div>
@@ -663,11 +670,11 @@
   <div class="wrap">
     <div class="section-head">
       <div class="section-kicker">For Local Businesses</div>
-      <h2 class="section-title">A real website for your business — built for you</h2>
+      <h1 class="section-title">A real website for your business — built for you</h1>
       <p class="section-sub">Not a free cookie-cutter page with someone else's name in the corner. A proper site with <strong>your name on your own domain</strong> — your services, your photos, and a contact button that actually reaches you. Built the same flat-price way I fix computers.</p>
     </div>
 
-    <div class="cards">
+    <div class="cards two-col">
       <article class="card featured">
         <div class="badge">Done For You</div>
         <h3>Website Build</h3>
@@ -712,9 +719,7 @@
           <li>The domain itself — about $20 a year, paid by you to the registrar, in your name</li>
         </ul>
       </article>
-    </div>
 
-    <div class="cards" style="grid-template-columns: 1fr; margin-top: 20px;">
       <article class="card">
         <h3>After Handoff — The Care Plan</h3>
         <div class="price">$29 <small>/ month</small></div>
@@ -737,7 +742,7 @@
     </div>
     <div class="steps">
       <div class="step"><div class="step-num">01</div><h3>Tell me about your business</h3><p>Email or text what you do, where, and your hours. Photos if you have them — phone photos are fine.</p></div>
-      <div class="step"><div class="step-num">02</div><h3>I build your draft</h3><p>I build on a proven layout and dress it in your business — your name, your colours, your words. You get a private link to look it over.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>I build your draft</h3><p>I build on a proven layout and dress it in your business — your name, your colors, your words. You get a private link to look it over.</p></div>
       <div class="step"><div class="step-num">03</div><h3>You check it, I fix it</h3><p>One round of changes — wording, photos, prices, hours — until it sounds like you.</p></div>
       <div class="step"><div class="step-num">04</div><h3>It goes live — and it's yours</h3><p>Connected to your domain and your Google profile. Logins handed over with a plain-words walkthrough. Balance paid at launch.</p></div>
     </div>
@@ -753,7 +758,7 @@
       <a class="email-btn" href="tel:+12543246226">(254) 324-6226</a>
       <a class="email-btn ghost" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
       <form class="cform" action="https://formsubmit.co/7ec82f0bb6e13c86da034615c5c9da90" method="POST">
-        <input type="hidden" name="_subject" value="New WEBSITE enquiry from the Synistrpcs website">
+        <input type="hidden" name="_subject" value="New WEBSITE inquiry from the Synistrpcs website">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_next" value="https://synistrpcs.com/thanks.html">
         <input type="text" name="_honey" style="display:none">
