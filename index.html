@@ -384,7 +384,7 @@
   .section-sub { color: var(--muted); margin-top: 12px; font-weight: 400; font-size: 17.5px; }
 
   /* ---------- Service cards ---------- */
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; align-items: start; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; }
   .card {
     position: relative;
     background: linear-gradient(180deg, var(--panel-2), var(--panel));
@@ -573,7 +573,7 @@
   .email-btn:hover { background: #5cff9c; }
   .email-btn:active { transform: translateY(1px); }
   .nav-mobile-actions { display: none; }
-  .card-cta { margin-top: 14px; }
+  .card-cta { margin-top: auto; padding-top: 14px; }
   .card-cta a { color: var(--green); font-weight: 700; text-decoration: none; }
   .card-cta a:hover { text-decoration: underline; }
   .email-btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
