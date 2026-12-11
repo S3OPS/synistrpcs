@@ -310,6 +310,8 @@
     color: #C9D2C9;
   }
   .hero-tagline strong { color: var(--text); font-weight: 600; }
+  .hero-human { margin-top: 12px; color: var(--muted); font-size: 16.5px; }
+  .hero-human strong { color: var(--green); }
   .hero-offer {
     display: inline-flex;
     align-items: center;
@@ -378,32 +380,31 @@
   .section-sub { color: var(--muted); margin-top: 12px; font-weight: 400; font-size: 17.5px; }
 
   /* ---------- Service cards ---------- */
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: start; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; align-items: start; }
   .card {
     position: relative;
     background: linear-gradient(180deg, var(--panel-2), var(--panel));
-    border: 1px solid var(--green-dim);
-    box-shadow: 0 0 20px rgba(43, 255, 125, 0.15);
+    border: 1px solid var(--line);
     border-radius: var(--radius);
     padding: 28px 26px 24px;
     display: flex;
     flex-direction: column;
-    text-align: center;
     transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
   }
   .card:hover {
-    border-color: var(--green);
+    border-color: var(--green-dim);
     transform: translateY(-3px);
-    box-shadow: 0 0 28px rgba(43, 255, 125, 0.28), 0 14px 34px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 24px rgba(43, 255, 125, 0.18), 0 14px 34px rgba(0, 0, 0, 0.5);
   }
+  .card h3, .card .price { text-align: center; }
   .card h3 { font-size: 20px; font-weight: 700; letter-spacing: 0.02em; line-height: 1.3; }
   .card .price { font-size: 34px; font-weight: 900; color: var(--green); margin: 10px 0 4px; }
   .card .price small { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0; }
   .card .price .ask { font-size: 21px; }
   .card p.lead { color: #C9D2C9; margin: 8px 0 14px; font-size: 16px; }
   .card ul { list-style: none; margin-top: 2px; }
-  .card li { padding: 5px 0; color: var(--muted); font-size: 15.5px; }
-  .card li::before { content: "✓"; margin-right: 8px; color: var(--green); font-weight: 700; }
+  .card li { padding: 5px 0 5px 26px; position: relative; color: var(--muted); font-size: 15.5px; }
+  .card li::before { content: "✓"; position: absolute; left: 2px; color: var(--green); font-weight: 700; }
   .card li strong { color: var(--text); font-weight: 600; }
   .badge {
     position: absolute;
@@ -592,10 +593,12 @@
   @media (max-width: 720px) {
     html { scroll-padding-top: 208px; }
     .nav-inner { padding-top: 12px; padding-bottom: 10px; gap: 9px; }
-    .nav-links { order: 3; width: 100%; margin-left: 0; flex-wrap: wrap; justify-content: center; row-gap: 2px; padding-bottom: 2px; }
+    .nav-links { order: 3; width: 100%; margin-left: 0; flex-wrap: wrap; justify-content: center; row-gap: 8px; padding-bottom: 2px; }
     .nav-links a { white-space: nowrap; padding: 9px 13px; }
 
     .hero { padding: 52px 18px 48px; }
+    .hero-logo { width: 76px; height: 76px; margin-bottom: 12px; }
+    .wm-nav { height: 30px; }
     .hero-offer { padding: 14px 18px; }
     .hero-offer .offer-text { text-align: center; }
     section.block { padding-top: 54px; }
@@ -605,7 +608,8 @@
     .about-box { padding: 26px 22px; }
     .about-photo { float: none; width: 100%; max-width: 100%; margin: 0 0 16px; }
     .btn { width: 100%; text-align: center; }
-    .hero-actions { flex-direction: column; }
+    .hero-actions { display: grid; grid-template-columns: 1fr 1fr; }
+    .hero-actions a:last-child { grid-column: 1 / -1; }
   }
 </style>
 </head>
@@ -621,6 +625,7 @@
     <a class="brand" href="#top"><img class="wm-img wm-nav" src="synistr-wordmark.png" alt="SYNISTR PCs"></a>
     <div class="nav-links">
       <a href="#services">Services</a>
+      <a href="#about">About</a>
       <a href="#how-it-works">How It Works</a>
       <a href="gaming.html">Gaming</a>
       <a href="websites.html">Websites</a>
@@ -634,8 +639,9 @@
 <header class="hero">
   <span class="hero-eyebrow">Whitney &amp; Hillsboro, Texas</span>
   <img class="hero-logo" src="synistr-logo.png" alt="SYNISTR PCs logo">
-  <h1 aria-label="SYNISTR PCs"><img class="wm-img wm-hero" src="synistr-wordmark.png" alt="SYNISTR PCs"></h1>
+  <h1>SYNISTR <span class="pcs">PCs</span></h1>
   <p class="hero-tagline">Computer repair for Whitney &amp; Hillsboro home users. <strong>One pair of hands, flat prices agreed up front</strong> — no hourly meter, no runaround, no surprises.</p>
+  <p class="hero-human">I'm <strong>Pablo</strong> — one pair of hands in Whitney. The person who answers your call is the person who does the work.</p>
 
   <div class="hero-offer">
     <div class="offer-price">$89</div>
@@ -644,7 +650,7 @@
 
   <div class="hero-actions">
     <a class="btn btn-primary" href="tel:+12543246226">Call (254) 324-6226</a>
-    <a class="btn btn-primary" href="sms:+12543246226">Text me</a>
+    <a class="btn btn-ghost" href="sms:+12543246226">Text me</a>
     <a class="btn btn-ghost" href="#services">See the flat prices</a>
   </div>
   <p class="hero-email">Prefer email? <a href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a></p>
@@ -754,6 +760,69 @@
       </article>
     </div>
   </div>
+
+<!-- ===================== WINDOWS ===================== -->
+<div id="windows" style="margin-top:48px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-kicker">Flat-Price Service</div>
+      <h2 class="section-title">Windows Upgrades &amp; Licenses</h2>
+    </div>
+
+    <div class="windows-card">
+      <div>
+        <h3>Stuck on an old Windows — or need a license key?</h3>
+        <p>I can upgrade an older Windows to the current version, or supply a <strong>fresh, proper license key</strong> for a new build or a machine that needs one. Ask me before you buy a key anywhere else, and I'll make sure you get the right one for your machine.</p>
+      </div>
+      <div class="windows-price">
+        <div class="price">$79</div>
+        <div class="per">flat labour</div>
+        <small>If your machine needs a license key, the key is priced and agreed with you up front — no surprises.</small>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-kicker">About</div>
+      <h2 class="section-title">One man. No shop front. No runaround.</h2>
+    </div>
+
+    <div class="about-box">
+      <img class="about-photo" src="pablo-about.jpg" alt="Pablo Chakone at his desk at home in Whitney">
+      <p>I'm <strong>Pablo Chakone</strong>, and SYNISTR PCs is a <strong>one-man shop</strong>. I work a day job in maintenance, and I fix computers <strong>evenings and weekends</strong> — that's why the hours are what they are, and I'd rather tell you that straight than pretend there's a shop full of staff.</p>
+      <p>What that means for you: <strong>you deal with me start to finish</strong>. The same person who answers your call, text, or email is the one who does the work and hands your computer back. If I look at a machine and it's honestly not worth fixing, I'll tell you that instead of taking your money. And every job is <strong>one flat price, agreed before I start</strong>.</p>
+      <p>I live right here in Whitney and work around Whitney, Hillsboro, and the Lake Whitney area. This is a local business run by a neighbour — not a call centre, not a chain.</p>
+      <p><strong>Why the name SYNISTR?</strong> It started as my tag building custom gaming PCs, and the name stuck. The work grew up, though — most days now it's neighbours' slow laptops, family photos that need protecting, and new computers that need setting up right.</p>
+
+      <div class="about-facts">
+        <div class="about-fact">
+          <div class="fact-label">Hours</div>
+          <div class="fact-value">Mon–Fri 4–10 PM<br>Sat–Sun 10 AM–8 PM</div>
+        </div>
+        <div class="about-fact">
+          <div class="fact-label">Payment</div>
+          <div class="fact-value">Cash, Cash App, or card — tap-to-pay on my phone</div>
+        </div>
+        <div class="about-fact">
+          <div class="fact-label">Parts</div>
+          <div class="fact-value">I send you the link, you buy it, I install it</div>
+        </div>
+        <div class="about-fact">
+          <div class="fact-label">Service Area</div>
+          <div class="fact-value">Within 25 miles of Whitney — no travel charge. Beyond that, a $20 non-refundable travel charge, paid when I arrive</div>
+        </div>
+        <div class="about-fact">
+          <div class="fact-label">Contact</div>
+          <div class="fact-value">Call or text (254) 324-6226, or email — I reply in the evening</div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ===================== HOW IT WORKS ===================== -->
@@ -763,13 +832,14 @@
       <div class="section-kicker">How It Works</div>
       <h2 class="section-title">Straightforward, start to finish</h2>
       <p class="section-sub">I don't stock parts — so here's exactly how a job runs, how the handoff works, and how we handle ordering a part, so there are no surprises.</p>
+  <p class="hero-human">I'm <strong>Pablo</strong> — one pair of hands in Whitney. The person who answers your call is the person who does the work.</p>
     </div>
 
     <div class="steps">
       <div class="step">
         <div class="step-num">01</div>
         <h3>Tell me what's going on</h3>
-        <p>Email me what's wrong, or what you want done. Plain words are fine — <strong>you don't need to know the technical name for anything.</strong></p>
+        <p>Call, text, or email me what's wrong, or what you want done. Plain words are fine — <strong>you don't need to know the technical name for anything.</strong></p>
       </div>
       <div class="step">
         <div class="step-num">02</div>
@@ -818,8 +888,12 @@
 </section>
 
 <!-- ===================== MORE ===================== -->
-<section class="block alt" id="more">
+<section class="block" id="more">
   <div class="wrap">
+    <div class="section-head">
+      <div class="section-kicker">Also on Offer</div>
+      <h2 class="section-title">Gaming PCs &amp; Local Websites</h2>
+    </div>
     <div class="cards">
       <article class="card">
         <h3>Gaming PCs</h3>
@@ -837,68 +911,9 @@
   </div>
 </section>
 
-<!-- ===================== WINDOWS ===================== -->
-<section class="block" id="windows" style="padding-top:56px;">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="section-kicker">New Service</div>
-      <h2 class="section-title">Windows Upgrades &amp; Licenses</h2>
-    </div>
 
-    <div class="windows-card">
-      <div>
-        <h3>Stuck on an old Windows — or need a license key?</h3>
-        <p>I can upgrade an older Windows to the current version, or supply a <strong>fresh, proper license key</strong> for a new build or a machine that needs one. Ask me before you buy a key anywhere else, and I'll make sure you get the right one for your machine.</p>
-      </div>
-      <div class="windows-price">
-        <div class="price">$79</div>
-        <div class="per">flat labour</div>
-        <small>If your machine needs a license key, the key is priced and agreed with you up front — no surprises.</small>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ===================== ABOUT ===================== -->
-<section class="block" id="about">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="section-kicker">About</div>
-      <h2 class="section-title">One man. No shop front. No runaround.</h2>
-    </div>
 
-    <div class="about-box">
-      <img class="about-photo" src="pablo-about.jpg" alt="Pablo Chakone at his desk at home in Whitney">
-      <p>I'm <strong>Pablo Chakone</strong>, and SYNISTR PCs is a <strong>one-man shop</strong>. I work a day job in maintenance, and I fix computers <strong>evenings and weekends</strong> — that's why the hours are what they are, and I'd rather tell you that straight than pretend there's a shop full of staff.</p>
-      <p>What that means for you: <strong>you deal with me start to finish</strong>. The same person who answers your email is the one who does the work and hands your computer back. If I look at a machine and it's honestly not worth fixing, I'll tell you that instead of taking your money. And every job is <strong>one flat price, agreed before I start</strong>.</p>
-      <p>I live right here in Whitney and work around Whitney, Hillsboro, and the Lake Whitney area. This is a local business run by a neighbour — not a call centre, not a chain.</p>
-      <p><strong>Why the name SYNISTR?</strong> It started as my tag building custom gaming PCs, and the name stuck. The work grew up, though — most days now it's neighbours' slow laptops, family photos that need protecting, and new computers that need setting up right.</p>
-
-      <div class="about-facts">
-        <div class="about-fact">
-          <div class="fact-label">Hours</div>
-          <div class="fact-value">Mon–Fri 4–10 PM<br>Sat–Sun 10 AM–8 PM</div>
-        </div>
-        <div class="about-fact">
-          <div class="fact-label">Payment</div>
-          <div class="fact-value">Cash, Cash App, or card — tap-to-pay on my phone</div>
-        </div>
-        <div class="about-fact">
-          <div class="fact-label">Parts</div>
-          <div class="fact-value">I send you the link, you buy it, I install it</div>
-        </div>
-        <div class="about-fact">
-          <div class="fact-label">Service Area</div>
-          <div class="fact-value">Within 25 miles of Whitney — no travel charge. Beyond that, a $20 non-refundable travel charge, paid when I arrive</div>
-        </div>
-        <div class="about-fact">
-          <div class="fact-label">Contact</div>
-          <div class="fact-value">Call or text (254) 324-6226, or email — I reply in the evening</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ===================== FAQ ===================== -->
 <section class="block" id="faq">
