@@ -382,17 +382,19 @@
   .card {
     position: relative;
     background: linear-gradient(180deg, var(--panel-2), var(--panel));
-    border: 1px solid var(--line);
+    border: 1px solid var(--green-dim);
+    box-shadow: 0 0 20px rgba(43, 255, 125, 0.15);
     border-radius: var(--radius);
     padding: 28px 26px 24px;
     display: flex;
     flex-direction: column;
+    text-align: center;
     transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
   }
   .card:hover {
-    border-color: var(--line-bright);
+    border-color: var(--green);
     transform: translateY(-3px);
-    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 28px rgba(43, 255, 125, 0.28), 0 14px 34px rgba(0, 0, 0, 0.5);
   }
   .card h3 { font-size: 20px; font-weight: 700; letter-spacing: 0.02em; line-height: 1.3; }
   .card .price { font-size: 34px; font-weight: 900; color: var(--green); margin: 10px 0 4px; }
@@ -400,8 +402,8 @@
   .card .price .ask { font-size: 21px; }
   .card p.lead { color: #C9D2C9; margin: 8px 0 14px; font-size: 16px; }
   .card ul { list-style: none; margin-top: auto; }
-  .card li { padding: 5px 0 5px 26px; position: relative; color: var(--muted); font-size: 15.5px; }
-  .card li::before { content: "✓"; position: absolute; left: 2px; color: var(--green); font-weight: 700; }
+  .card li { padding: 5px 0; color: var(--muted); font-size: 15.5px; }
+  .card li::before { content: "✓"; margin-right: 8px; color: var(--green); font-weight: 700; }
   .card li strong { color: var(--text); font-weight: 600; }
   .badge {
     position: absolute;
@@ -417,7 +419,11 @@
     padding: 5px 13px;
     box-shadow: 0 4px 16px rgba(43, 255, 125, 0.35);
   }
-  .card.featured { border-color: var(--green-dim); }
+  .card.featured { border-color: var(--green); }
+  .card.excluded { border-color: #d33; box-shadow: 0 0 20px rgba(255, 70, 70, 0.18); }
+  .card.excluded:hover { border-color: #ff5a5a; box-shadow: 0 0 28px rgba(255, 70, 70, 0.3), 0 14px 34px rgba(0,0,0,0.5); }
+  .card.excluded ul.nolist li::before { content: "\2717"; color: #ff5a5a; }
+
 
   /* ---------- How it works ---------- */
   .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
@@ -669,10 +675,10 @@
         </ul>
       </article>
 
-      <article class="card">
+      <article class="card excluded">
         <h3>What's not in the $499</h3>
         <p class="lead">Straight up front, so there are no surprises later:</p>
-        <ul>
+        <ul class="nolist">
           <li>Online stores or card payments on the site itself — not offered. (Booking is the tier above.)</li>
           <li>Logo design and photography — I work with what you have</li>
           <li>The domain itself — about $20 a year, paid by you to the registrar, in your name</li>
