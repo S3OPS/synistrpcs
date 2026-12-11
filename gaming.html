@@ -566,6 +566,12 @@
   .card-cta a:hover { text-decoration: underline; }
   .email-btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
   .email-btn.ghost:hover { border-color: var(--green-dim); color: var(--green); background: transparent; }
+  .cform { margin-top: 24px; text-align: left; display: grid; gap: 12px; }
+  .cform label { font-size: 14px; color: var(--faint); display: grid; gap: 6px; }
+  .cform input, .cform textarea { background: #0a0d0a; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; color: #eef2ee; font: inherit; font-size: 16px; width: 100%; }
+  .cform input:focus, .cform textarea:focus { outline: 2px solid var(--green-dim); border-color: var(--green-dim); }
+  .cform .btn { justify-self: start; }
+
   .nav-links a.active { color: var(--green); border-color: var(--green-dim); }
   .build-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .build-photos img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
@@ -743,23 +749,21 @@
       <p>Call or text, or email — I read and reply in the evening, after my day job, usually the same evening.</p>
       <a class="email-btn" href="tel:+12543246226">(254) 324-6226</a>
       <a class="email-btn ghost" href="mailto:Synistrpcs@gmail.com">Synistrpcs@gmail.com</a>
-      <form class="cform" action="https://formsubmit.co/7ec82f0bb6e13c86da034615c5c9da90" method="POST" style="margin-top:26px; text-align:left;">
+      <form class="cform" action="https://formsubmit.co/7ec82f0bb6e13c86da034615c5c9da90" method="POST">
         <input type="hidden" name="_subject" value="New gaming inquiry from the Synistrpcs website">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_next" value="https://synistrpcs.com/thanks.html">
-        <div class="frow">
-          <label>Your name
-            <input type="text" name="name" required autocomplete="name">
-          </label>
-          <label>Phone or email
-            <input type="text" name="contact" required>
-          </label>
-        </div>
+        <input type="text" name="_honey" style="display:none">
+        <label>Your name
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>Your phone number or email — so I can reply
+          <input type="text" name="contact" required>
+        </label>
         <label>Tell me about the build
           <textarea name="message" rows="4" required placeholder="Your budget, the games you play, and the resolution you play at — or what your current rig is doing. Your own words are fine."></textarea>
         </label>
-        <button class="email-btn" type="submit" style="border:none; cursor:pointer; font:inherit;">Send it over</button>
-        <p class="form-note">Goes straight to my inbox — no account, no spam list. Rather talk? The number above works too.</p>
+        <button type="submit" class="btn btn-primary">Send it to me</button>
       </form>
     </div>
   </div>
