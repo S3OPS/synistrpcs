@@ -5,86 +5,215 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Main Street Barber — Book Online | DEMO TEMPLATE</title>
 <meta name="description" content="Demo booking website template by SYNISTR PCs. Services, prices, and online booking for a local barber.">
+<!-- ============================================================
+  BOOKING TEMPLATE v2 — SYNISTR PCs
+  To make this a client's live site:
+  1. Replace the demo business name, services, prices, hours,
+     phone, town, barber name/story, and reviews.
+  2. Swap the demo photos in /assets for the client's real photos.
+  3. Recolor: change --accent (and --accent-dark) below.
+  4. Booking widget: paste the client's Square Appointments or
+     Calendly embed code where marked in the BOOKING section,
+     replacing the preview mock. Their account, their settings.
+  5. Remove the DEMO banner and the demo notes.
+  No online store, no card payments on the page itself — the
+  booking system handles confirmations and reminders.
+============================================================ -->
 <style>
-  /* ============ BOOKING TEMPLATE — SYNISTR PCs ============
-     Client setup notes:
-     1. Change --accent to the client's brand colour. Everything follows.
-     2. Replace the demo business name, services, prices, hours, phone, town.
-     3. Booking widget: paste the client's Square Appointments or Calendly
-        embed code where marked in the BOOKING section. Their account,
-        their name, their card on file — never the builder's.
-     4. No online store, no card payments on the page itself — the booking
-        service handles reminders, no-show settings, and deposits.
-  ========================================================== */
   :root{
-    --accent:#1f7a3d;          /* client brand colour */
+    --accent:#1f7a3d;
+    --accent-dark:#14532a;
     --ink:#1c1e1c;
-    --paper:#faf8f4;
-    --card:#ffffff;
     --muted:#5c605c;
-    --line:#e3ded2;
+    --bg:#faf8f4;
+    --card:#ffffff;
+    --line:#e5e0d5;
+    --radius:14px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.55}
-  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
   .demo-banner{background:#b3261e;color:#fff;text-align:center;font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;padding:8px 12px}
-  header{padding:44px 0 10px;text-align:center}
-  header .kicker{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);font-weight:700}
-  header h1{font-size:44px;line-height:1.1;margin:10px 0 6px}
-  header p{color:var(--muted);font-size:18px}
-  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px}
-  .btn{font-family:Arial,sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:13px 26px;border-radius:8px;display:inline-block}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header.site{position:sticky;top:0;z-index:40;background:rgba(250,248,244,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .site-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{font-size:20px;font-weight:700;letter-spacing:.02em}
+  .brand span{color:var(--accent)}
+  nav.main{display:flex;gap:20px;font-family:Arial,sans-serif;font-size:14px}
+  nav.main a{color:var(--ink);text-decoration:none}
+  nav.main a:hover{color:var(--accent)}
+  .btn{display:inline-block;padding:13px 26px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;font-size:15px}
   .btn-book{background:var(--accent);color:#fff}
-  .btn-call{background:transparent;color:var(--ink);border:2px solid var(--ink)}
-  section{padding:30px 0}
-  h2{font-size:28px;margin-bottom:6px}
-  .sub{color:var(--muted);margin-bottom:18px}
-  .svc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
-  .svc h3{font-size:20px}
-  .svc p{color:var(--muted);font-size:15px}
-  .svc .price{font-family:Arial,sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
-  .svc .price small{display:block;font-weight:400;color:var(--muted);font-size:13px;text-align:right}
-  .book-box{background:var(--card);border:2px dashed var(--accent);border-radius:12px;padding:34px 24px;text-align:center}
-  .book-box h3{font-size:22px;margin-bottom:8px}
-  .book-box p{color:var(--muted);max-width:520px;margin:0 auto 16px}
-  .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  @media(max-width:620px){.info-grid{grid-template-columns:1fr}header h1{font-size:34px}}
-  .info{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
-  .info h3{font-size:18px;margin-bottom:8px}
-  .info p,.info li{color:var(--muted);font-size:15px}
-  .info ul{list-style:none}
-  .info li{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px dotted var(--line)}
-  .info li:last-child{border-bottom:none}
-  footer{border-top:1px solid var(--line);margin-top:20px;padding:22px 0 34px;text-align:center;color:var(--muted);font-size:14px}
-  footer a{color:var(--accent)}
+  .btn-book:hover{background:var(--accent-dark)}
+  .btn-ghost{background:transparent;color:#fff;border:2px solid #fff}
+  .btn-call{background:#fff;color:var(--ink);border:2px solid var(--line)}
+  header .btn{padding:10px 20px}
+  .hero{position:relative;color:#fff;text-align:center;padding:110px 20px 90px;background:#222 url('assets/hero-shop.jpg') center/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,10,.55),rgba(10,12,10,.68))}
+  .hero>*{position:relative}
+  .hero .town{font-family:Arial,sans-serif;letter-spacing:.28em;font-size:13px;text-transform:uppercase;opacity:.9}
+  .hero h1{font-size:52px;line-height:1.08;margin:12px 0 10px}
+  .hero p{font-size:19px;max-width:560px;margin:0 auto 8px}
+  .hero .stars{color:#ffc93c;font-size:17px;letter-spacing:.14em}
+  .hero .rating-note{font-family:Arial,sans-serif;font-size:13.5px;opacity:.92;margin-bottom:26px}
+  .hero .btn{margin:4px 6px}
+  .perks{background:#fff;border-bottom:1px solid var(--line)}
+  .perks .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:22px;padding-bottom:22px}
+  .perk{text-align:center;padding:10px 6px}
+  .perk .ic{font-size:26px}
+  .perk h3{font-size:16.5px;margin:6px 0 2px}
+  .perk p{font-size:13.5px;color:var(--muted)}
+  section{padding:64px 0}
+  h2{font-size:31px;text-align:center;margin-bottom:8px}
+  .sub{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 34px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin-bottom:12px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  .svc h3{font-size:19px}
+  .svc p{color:var(--muted);font-size:14.5px}
+  .svc .right{text-align:right;white-space:nowrap}
+  .price{font-size:22px;font-weight:700;color:var(--accent)}
+  .mins{font-family:Arial,sans-serif;font-size:12.5px;color:var(--muted)}
+  .barber-sec{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .barber-grid{display:grid;grid-template-columns:340px 1fr;gap:38px;align-items:center}
+  .barber-grid img{width:100%;border-radius:var(--radius);display:block}
+  .barber-grid h2{text-align:left}
+  .barber-grid p{margin-bottom:12px;color:#333633}
+  .barber-grid .sig{font-size:19px;color:var(--accent);font-weight:700}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .gallery img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);display:block}
+  .reviews-sec{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .review{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .review .stars{color:#e8a812;letter-spacing:.12em;margin-bottom:8px}
+  .review p{font-size:15.5px;margin-bottom:10px}
+  .review .who{font-family:Arial,sans-serif;font-size:13px;color:var(--muted)}
+  .mock-cal{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
+  .mock-cal .cal-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+  .mock-cal .cal-head strong{font-size:17px}
+  .preview-tag{font-family:Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:#b3261e;border:1.5px solid #b3261e;border-radius:6px;padding:3px 8px}
+  .days{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .day{font-family:Arial,sans-serif;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:7px 11px;background:var(--bg)}
+  .day.sel{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .slots{display:flex;gap:8px;flex-wrap:wrap}
+  .slot{font-family:Arial,sans-serif;font-size:13.5px;border:1.5px solid var(--accent);color:var(--accent);border-radius:999px;padding:7px 14px}
+  .slot.taken{border-color:var(--line);color:#b9bdb9;text-decoration:line-through}
+  .book-box{background:var(--card);border:2px dashed var(--accent);border-radius:var(--radius);padding:30px 24px;text-align:center}
+  .book-box h3{font-size:21px;margin-bottom:8px}
+  .book-box p{color:var(--muted);max-width:520px;margin:0 auto 6px}
+  .book-call{text-align:center;margin-top:18px;font-size:17px}
+  .faq-sec{background:#fff;border-top:1px solid var(--line)}
+  .faq{max-width:760px;margin:0 auto}
+  .faq-item{border-bottom:1px solid var(--line);padding:16px 4px}
+  .faq-item h3{font-size:17.5px;margin-bottom:4px}
+  .faq-item p{color:#3c403c;font-size:15.5px}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .visit-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .visit-card h3{font-size:19px;margin-bottom:12px}
+  .hours-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+  .hours-row:last-child{border-bottom:none}
+  .visit-card p{margin-bottom:10px;color:#333633}
+  footer{background:#191b19;color:#cfd2cf;text-align:center;padding:38px 20px 90px;font-size:14.5px}
+  footer .fname{color:#fff;font-size:19px;margin-bottom:6px}
+  footer a{color:#cfd2cf}
+  .socials{margin:12px 0;font-family:Arial,sans-serif;font-size:13.5px}
+  .socials a{margin:0 10px;text-decoration:none;border:1px solid #3a3d3a;border-radius:999px;padding:7px 15px;display:inline-block}
+  .credit{margin-top:14px;font-size:12.5px;color:#8b8f8b}
+  .bookbar{display:none}
+  @media (max-width:760px){
+    nav.main{display:none}
+    .hero{padding:74px 18px 62px}
+    .hero h1{font-size:38px}
+    .perks .wrap{grid-template-columns:1fr 1fr}
+    .barber-grid{grid-template-columns:1fr}
+    .barber-grid img{max-width:340px;margin:0 auto}
+    .reviews{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr}
+    .visit-grid{grid-template-columns:1fr}
+    .bookbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px}
+    .bookbar a{flex:1;text-align:center}
+  }
 </style>
 </head>
 <body>
 
 <div class="demo-banner">DEMO TEMPLATE — built by SYNISTR PCs. Demo business, demo prices. Not a live site.</div>
 
-<header>
-  <div class="wrap">
-    <div class="kicker">Whitney, Texas</div>
-    <h1>Main Street Barber</h1>
-    <p>Walk-ins welcome — or book your chair ahead and skip the wait.</p>
-    <div class="cta-row">
-      <a class="btn btn-book" href="#book">Book an Appointment</a>
-      <a class="btn btn-call" href="tel:+12540000000">Call (254) 000-0000</a>
-    </div>
+<header class="site">
+  <div class="wrap site-inner">
+    <div class="brand">Main Street <span>Barber</span></div>
+    <nav class="main">
+      <a href="#services">Services</a>
+      <a href="#barber">Your Barber</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Hours &amp; Directions</a>
+    </nav>
+    <a class="btn btn-book" href="#book">Book an Appointment</a>
   </div>
 </header>
+
+<div class="hero">
+  <div class="town">Whitney, Texas</div>
+  <h1>Main Street Barber</h1>
+  <p>Walk-ins welcome — or book your chair ahead and skip the wait.</p>
+  <div class="stars">★★★★★</div>
+  <div class="rating-note">4.9 from 120+ neighbors</div>
+  <a class="btn btn-book" href="#book">Book an Appointment</a>
+  <a class="btn btn-ghost" href="tel:+12540000000">Call (254) 000-0000</a>
+</div>
+
+<div class="perks">
+  <div class="wrap">
+    <div class="perk"><div class="ic">✂️</div><h3>Hot-Towel Finish</h3><p>Every cut ends the proper way</p></div>
+    <div class="perk"><div class="ic">🪒</div><h3>Straight-Razor Detail</h3><p>Clean edges, no shortcuts</p></div>
+    <div class="perk"><div class="ic">🚶</div><h3>Walk-Ins Welcome</h3><p>No appointment? Come on in</p></div>
+    <div class="perk"><div class="ic">💬</div><h3>Text Reminders</h3><p>A nudge the day before, every time</p></div>
+  </div>
+</div>
 
 <section id="services">
   <div class="wrap">
     <h2>Services &amp; Prices</h2>
     <p class="sub">Every cut includes a hot-towel finish. Prices are the price — no surprises at the till.</p>
+    <div class="svc"><div><h3>Haircut</h3><p>Consultation, cut, style, hot towel.</p></div><div class="right"><div class="price">$25</div><div class="mins">30 min</div></div></div>
+    <div class="svc"><div><h3>Haircut &amp; Beard Trim</h3><p>The full works — cut plus beard shaping and oil.</p></div><div class="right"><div class="price">$35</div><div class="mins">45 min</div></div></div>
+    <div class="svc"><div><h3>Beard Trim</h3><p>Shape, line-up, hot towel, beard oil.</p></div><div class="right"><div class="price">$15</div><div class="mins">20 min</div></div></div>
+    <div class="svc"><div><h3>Kids' Cut (12 &amp; under)</h3><p>Patient, unhurried — first-haircut certificates for the little ones.</p></div><div class="right"><div class="price">$18</div><div class="mins">30 min</div></div></div>
+    <div class="svc"><div><h3>Senior Cut (65+)</h3><p>Weekday mornings before noon.</p></div><div class="right"><div class="price">$20</div><div class="mins">30 min</div></div></div>
+  </div>
+</section>
 
-    <div class="svc"><div><h3>Haircut</h3><p>Consultation, cut, style, hot towel.</p></div><div class="price">$25<small>30 min</small></div></div>
-    <div class="svc"><div><h3>Haircut &amp; Beard Trim</h3><p>The full works — cut plus beard shaping and oil.</p></div><div class="price">$35<small>45 min</small></div></div>
-    <div class="svc"><div><h3>Beard Trim</h3><p>Shape, line-up, hot towel, beard oil.</p></div><div class="price">$15<small>20 min</small></div></div>
-    <div class="svc"><div><h3>Kids' Cut (12 &amp; under)</h3><p>Patient, unhurried — first-haircut certificates for the little ones.</p></div><div class="price">$18<small>30 min</small></div></div>
-    <div class="svc"><div><h3>Senior Cut (65+)</h3><p>Weekday mornings before noon.</p></div><div class="price">$20<small>30 min</small></div></div>
+<section class="barber-sec" id="barber">
+  <div class="wrap barber-grid">
+    <img src="assets/barber.jpg" alt="Marcus, the barber, standing in his shop">
+    <div>
+      <h2>Meet Your Barber</h2>
+      <p>Marcus Doyle has been cutting hair for 14 years — the last six of them right here on Main Street. He learned the trade in his uncle's shop, still sharpens his own razors, and still believes a haircut should never feel rushed.</p>
+      <p>One chair, one barber, no hand-offs. The cut you ask for is the cut you get, from the man you asked.</p>
+      <p class="sig">— Marcus Doyle, owner &amp; barber</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>From the Chair</h2>
+    <p class="sub">Real work, done in this shop.</p>
+    <div class="gallery">
+      <img src="assets/cut.jpg" alt="A haircut in progress" loading="lazy">
+      <img src="assets/beard.jpg" alt="A hot-towel beard trim" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="reviews-sec" id="reviews">
+  <div class="wrap">
+    <h2>What the Neighbors Say</h2>
+    <p class="sub">Demo reviews — on a live site, these are the shop's real Google reviews.</p>
+    <div class="reviews">
+      <div class="review"><div class="stars">★★★★★</div><p>"Best cut I've had in Hill County, and I was in and out in half an hour. Booked my next one before I left the chair."</p><div class="who">— Dale R., Whitney</div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Marcus is the only person I trust with my son's hair. Patient, kind, and the first-haircut certificate made his day."</p><div class="who">— Sarah M., Hillsboro</div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"The text reminder saved me — I'd have forgotten my appointment for sure. Beard trim is worth every penny."</p><div class="who">— Tom W., Laguna Park</div></div>
+    </div>
   </div>
 </section>
 
@@ -92,47 +221,80 @@
   <div class="wrap">
     <h2>Book Online</h2>
     <p class="sub">Pick your service, pick your time — you'll get a text reminder the day before.</p>
+
+    <div class="mock-cal" aria-hidden="true">
+      <div class="cal-head"><strong>Choose a time</strong><span class="preview-tag">PREVIEW</span></div>
+      <div class="days">
+        <span class="day">Tue 15</span><span class="day sel">Wed 16</span><span class="day">Thu 17</span><span class="day">Fri 18</span><span class="day">Sat 19</span>
+      </div>
+      <div class="slots">
+        <span class="slot">9:00 AM</span><span class="slot taken">10:30 AM</span><span class="slot">12:00 PM</span><span class="slot">1:30 PM</span><span class="slot taken">3:00 PM</span><span class="slot">4:30 PM</span>
+      </div>
+    </div>
+
+    <!-- ================= BOOKING WIDGET SLOT =================
+      Paste the client's booking embed code here, REPLACING the
+      preview mock above:
+      - Square Appointments: their booking widget embed, OR
+      - Calendly: their inline embed snippet.
+      The account belongs to the client (their name, their email,
+      their card). Deposit / no-show settings live in THEIR
+      booking account, not on this page.
+    ========================================================== -->
     <div class="book-box">
-      <!-- ================= BOOKING WIDGET SLOT =================
-           Paste the client's booking embed code here:
-           - Square Appointments: their booking widget embed, OR
-           - Calendly: their inline embed snippet.
-           The account belongs to the client (their name, their email,
-           their card). Deposit / no-show settings live in THEIR
-           booking account, not on this page.
-      ========================================================== -->
       <h3>Booking widget goes here</h3>
       <p>On the live site, this box holds the shop's booking calendar — services, available times, and instant confirmation with a text reminder.</p>
-      <a class="btn btn-book" href="tel:+12540000000">Or call to book: (254) 000-0000</a>
+    </div>
+    <p class="book-call">Or call to book: <a href="tel:+12540000000">(254) 000-0000</a></p>
+  </div>
+</section>
+
+<section class="faq-sec" id="faq">
+  <div class="wrap">
+    <h2>Good to Know</h2>
+    <p class="sub">The questions everybody asks, answered straight.</p>
+    <div class="faq">
+      <div class="faq-item"><h3>Do I need an appointment?</h3><p>No — walk-ins are always welcome. Booking ahead just means your chair is waiting when you are.</p></div>
+      <div class="faq-item"><h3>Running late?</h3><p>Call and we'll hold your chair for 10 minutes. After that, we'll fit you in as soon as a chair opens.</p></div>
+      <div class="faq-item"><h3>Need to cancel?</h3><p>Cancel from the link in your confirmation text — no charge, no hard feelings. Life happens.</p></div>
+      <div class="faq-item"><h3>First haircut for a little one?</h3><p>Bring them in — first cuts get a certificate and a photo for the fridge, and there's never a rush.</p></div>
+      <div class="faq-item"><h3>How do I pay?</h3><p>Cash and cards accepted. Tips are never expected and always appreciated.</p></div>
     </div>
   </div>
 </section>
 
 <section id="visit">
   <div class="wrap">
-    <div class="info-grid">
-      <div class="info">
+    <h2>Hours &amp; Directions</h2>
+    <p class="sub">Find us on Main Street — parking right out front.</p>
+    <div class="visit-grid">
+      <div class="visit-card">
         <h3>Hours</h3>
-        <ul>
-          <li><span>Tuesday – Friday</span><span>9 AM – 6 PM</span></li>
-          <li><span>Saturday</span><span>8 AM – 2 PM</span></li>
-          <li><span>Sunday – Monday</span><span>Closed</span></li>
-        </ul>
+        <div class="hours-row"><span>Tuesday – Friday</span><span>9 AM – 6 PM</span></div>
+        <div class="hours-row"><span>Saturday</span><span>8 AM – 2 PM</span></div>
+        <div class="hours-row"><span>Sunday – Monday</span><span>Closed</span></div>
       </div>
-      <div class="info">
-        <h3>Good to know</h3>
-        <p>Running late? Call and we'll hold your chair 10 minutes. Need to cancel? Cancel from the link in your confirmation text — no charge, no hard feelings. Cash and cards accepted.</p>
+      <div class="visit-card">
+        <h3>Find Us</h3>
+        <p>Main Street Barber<br>000 Main Street<br>Whitney, TX 76692</p>
+        <p>Two doors down from the courthouse square, under the striped pole.</p>
+        <a class="btn btn-book" href="https://www.google.com/maps/search/?api=1&amp;query=Main+Street+Whitney+TX" target="_blank" rel="noopener">Get Directions</a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    Main Street Barber · 000 Main Street, Whitney, TX · (254) 000-0000<br>
-    Website built by <a href="#">SYNISTR PCs</a> — demo template, not a live business site.
-  </div>
+  <div class="fname">Main Street Barber</div>
+  <div>000 Main Street, Whitney, TX · (254) 000-0000</div>
+  <div class="socials"><a href="#">Facebook</a><a href="#">Instagram</a></div>
+  <div class="credit">Website built by SYNISTR PCs — demo template, not a live business site.</div>
 </footer>
+
+<div class="bookbar">
+  <a class="btn btn-call" href="tel:+12540000000">Call</a>
+  <a class="btn btn-book" href="#book">Book an Appointment</a>
+</div>
 
 </body>
 </html>
