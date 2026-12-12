@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Emilio's Tire & Auto Shop — 24-Hour Road Service, Abbott TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter',sans-serif; background:#141414; color:#f0ece7; padding-bottom:80px; }
+  .demo { background:#e65100; color:#fff; text-align:center; font-size:13px; font-weight:800; padding:8px 12px; }
+  .hero { position:relative; min-height:428px; display:flex; align-items:flex-end; overflow:hidden; background:#0a0a0a; }
+  .hero img.bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.8; }
+  .hero .shade { position:absolute; inset:0; background:linear-gradient(180deg,rgba(10,6,3,.3),rgba(10,6,3,.94)); }
+  .hero .inner { position:relative; width:100%; max-width:640px; margin:0 auto; padding:42px 18px 20px; }
+  .pill { display:inline-block; background:rgba(0,0,0,.55); border:1.5px solid #ff9800; color:#ffb74d; font-weight:800; font-size:12.5px; letter-spacing:.6px; padding:6px 12px; border-radius:999px; margin-bottom:10px; }
+  h1 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:39px; line-height:1; text-transform:uppercase; }
+  h1 span { color:#ff9800; }
+  .stars { color:#ffb300; font-size:16px; margin:9px 0 3px; letter-spacing:2px; }
+  .sub { font-size:15px; opacity:.93; }
+  .bigcall { display:flex; align-items:center; justify-content:center; gap:10px; background:#d32f2f; color:#fff; text-decoration:none; font-weight:800; font-size:20px; padding:17px 12px; border-radius:12px; margin-top:17px; }
+  .bigcall svg { width:21px; height:21px; fill:currentColor; }
+  .row2 { display:flex; gap:10px; margin-top:10px; }
+  .btn2 { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:800; font-size:15px; padding:14px 8px; border-radius:12px; }
+  .btn2 svg { width:17px; height:17px; fill:currentColor; }
+  .pin { background:#ff9800; color:#1a1005; }
+  .dirb { background:#26221e; color:#fff; border:1.5px solid #4a4239; }
+  main { max-width:640px; margin:0 auto; padding:6px 16px 0; }
+  h2 { font-family:'Barlow Condensed',sans-serif; font-size:28px; text-transform:uppercase; letter-spacing:.6px; margin:26px 0 10px; }
+  h2 em { font-style:normal; color:#ff9800; }
+  .split { display:grid; grid-template-columns:1fr; gap:12px; }
+  .panel { background:#1e1b18; border:1px solid #38312a; border-radius:14px; padding:16px; }
+  .panel h3 { font-family:'Barlow Condensed',sans-serif; font-size:21px; text-transform:uppercase; color:#ff9800; margin-bottom:8px; }
+  .panel li { list-style:none; font-size:14.5px; padding:7px 0 7px 26px; position:relative; border-bottom:1px solid #2c2721; }
+  .panel li:last-child { border-bottom:0; }
+  .panel li::before { content:"▸"; position:absolute; left:4px; color:#ff9800; font-weight:900; }
+  .quote { background:#1e1b18; border-left:4px solid #ff9800; border-radius:0 10px 10px 0; padding:13px 15px; margin-bottom:10px; font-size:14.5px; }
+  .quote b { display:block; margin-top:6px; color:#ffb74d; font-size:13px; }
+  .card { background:#1e1b18; border:1px solid #38312a; border-radius:14px; padding:16px; margin-top:10px; }
+  .card iframe { width:100%; height:220px; border:0; border-radius:10px; margin-top:10px; }
+  table.hours { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.hours td { padding:6px 2px; border-bottom:1px solid #2c2721; }
+  table.hours tr:last-child td { border-bottom:0; }
+  table.hours td:last-child { text-align:right; font-weight:700; }
+  .h24 { color:#7ee787; font-weight:800; }
+  .closed { color:#ef9a9a; font-weight:800; }
+  .addr { font-size:15px; font-weight:700; margin-top:6px; }
+  .access { display:inline-block; margin-top:10px; background:#26221e; border:1px solid #4a4239; color:#ffb74d; font-size:12.5px; font-weight:700; padding:6px 11px; border-radius:999px; }
+  .mapimg { width:100%; height:220px; object-fit:cover; border-radius:10px; margin-top:10px; display:block; }
+  footer { text-align:center; font-size:13px; color:#9a8d7d; padding:26px 16px 8px; }
+  .pitchwrap { max-width:640px; margin:0 auto; padding:0 16px 10px; }
+  .pitch { background:#1e1b18; border:2px solid #ff9800; border-radius:14px; padding:18px 16px; text-align:center; margin-top:6px; }
+  .pitch h3 { font-family:'Barlow Condensed',sans-serif; font-size:23px; text-transform:uppercase; color:#ff9800; margin-bottom:6px; }
+  .pitch p { font-size:14px; margin-bottom:8px; color:#ddd3c6; }
+  .pitch a { color:#ffb74d; font-weight:800; }
+  .sticky { position:fixed; left:0; right:0; bottom:0; display:flex; z-index:50; box-shadow:0 -3px 14px rgba(0,0,0,.5); }
+  .sticky a { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:800; font-size:16px; padding:16px 8px; }
+  .sticky svg { width:18px; height:18px; fill:currentColor; }
+  .sticky .c { background:#d32f2f; color:#fff; }
+  .sticky .t { background:#ff9800; color:#1a1005; }
+</style>
+</head>
+<body>
+<div class="demo">Demo site built by SYNISTR PCs — this is not Emilio's Tire &amp; Auto Shop's live website.</div>
+
+<header class="hero">
+  <img class="bg" src="assets/hero.jpg" alt="Tire service up close">
+  <div class="shade"></div>
+  <div class="inner">
+    <span class="pill">I-35 NORTH FRONTAGE RD · ABBOTT, TX</span>
+    <h1>Emilio's <span>Tire &amp; Auto</span></h1>
+    <div class="stars">★★★★★</div>
+    <p class="sub"><strong>4.6 stars · 122 reviews</strong> · 24-hour road service on I-35</p>
+    <a class="bigcall" href="tel:+12543498813"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call 24-HR Road Service</a>
+    <div class="row2">
+      <a class="btn2 pin" href="sms:+12543498813?&body=Hi%2C%20I%20need%20roadside%20help.%20My%20location%20pin%20is%20attached."><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Text Your Location Pin</a>
+      <a class="btn2 dirb" href="https://www.google.com/maps/dir/?api=1&destination=1076+I+35+N+Frontage+Rd+Abbott+TX+76621" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.7 11.3l-9-9c-.4-.4-1-.4-1.4 0l-9 9c-.4.4-.4 1 0 1.4l9 9c.4.4 1 .4 1.4 0l9-9c.4-.4.4-1 0-1.4zM14 14.5V12h-4v3H8v-4c0-.6.4-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>Directions</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h2>Two Ways We <em>Get You Rolling</em></h2>
+  <div class="split">
+    <div class="panel">
+      <h3>24-Hour Road Service — I-35</h3>
+      <ul>
+        <li>Roadside tire service, around the clock on weekdays</li>
+        <li>Towing and recovery when a fix on the shoulder won't do</li>
+        <li>Text your location pin — we find you faster</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>In-Shop Tire &amp; Auto Repair</h3>
+      <ul>
+        <li>Tire installation, repairs, and retreading</li>
+        <li>New and used tire sales</li>
+        <li>General auto repair</li>
+        <li>Oil changes and routine maintenance</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Travelers <em>We've Helped</em></h2>
+  <div class="quote">"We were traveling through from Ohio and got a flat. These guys were AMAZING with patching it and getting us back on our trip."<b>— Road-trip customer</b></div>
+  <div class="quote">"Helped me get back on the road quickly. Great guys!"<b>— Roadside customer</b></div>
+  <div class="quote">"Our alternator died on a road trip. They diagnosed it in minutes, had the car ready the next morning, and even gave us a ride to our hotel."<b>— Road-trip customer</b></div>
+
+  <h2>Hours &amp; <em>Location</em></h2>
+  <div class="card">
+    <table class="hours">
+      <tr><td>Monday – Friday</td><td class="h24">Open 24 Hours</td></tr>
+      <tr><td>Saturday</td><td>9 AM – 3 PM</td></tr>
+      <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+    </table>
+    <p class="addr">1076 I 35 N Frontage Rd, Abbott, TX 76621 · <a href="tel:+12543498813" style="color:inherit">(254) 349-8813</a></p>
+    <span class="access">Wheelchair-accessible entrance &amp; parking</span>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=1076+I+35+N+Frontage+Rd+Abbott+TX+76621" target="_blank" rel="noopener"><img class="mapimg" src="assets/map.jpg" alt="Map — Emilio's Tire & Auto, 1076 I 35 N Frontage Rd, Abbott"></a><p style="font-size:12.5px;font-weight:700;margin-top:6px;opacity:.75">Tap the map for directions</p>
+  </div>
+</main>
+
+<footer>Emilio's Tire &amp; Auto Shop · 1076 I 35 N Frontage Rd, Abbott, TX 76621 · (254) 349-8813</footer>
+
+<div class="pitchwrap">
+  <div class="pitch">
+    <h3>Like this site? It's yours.</h3>
+    <p>This demo was built for Emilio's Tire &amp; Auto Shop by <strong>SYNISTR PCs</strong>. Your full site — your photos, your services, your domain — is <strong>$499 flat</strong> ($250 to start, $249 at launch).</p>
+    <p><a href="https://synistrpcs.com">synistrpcs.com</a> · <a href="tel:+12543246226">(254) 324-6226</a></p>
+  </div>
+</div>
+
+<div class="sticky">
+  <a class="c" href="tel:+12543498813"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call Now</a>
+  <a class="t" href="sms:+12543498813?&body=Hi%2C%20I%20need%20roadside%20help.%20My%20location%20pin%20is%20attached."><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Text Your Pin</a>
+</div>
+</body>
+</html>

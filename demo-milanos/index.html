@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Milano's Pizza — Grandview, TX | Pizza, Pasta & More</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter',sans-serif; background:#fdf8f2; color:#2b2320; padding-bottom:78px; }
+  .demo { background:#7a1f1f; color:#fff; text-align:center; font-size:13px; font-weight:700; padding:8px 12px; }
+  .hero { position:relative; min-height:398px; display:flex; align-items:flex-end; overflow:hidden; background:#1c1512; }
+  .hero img.bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .hero .shade { position:absolute; inset:0; background:linear-gradient(180deg,rgba(20,10,5,.25),rgba(20,10,5,.88)); }
+  .hero .inner { position:relative; width:100%; max-width:640px; margin:0 auto; padding:42px 18px 20px; color:#fff; }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+  .badge { background:#b3271e; color:#fff; font-size:11.5px; font-weight:800; padding:5px 10px; border-radius:999px; letter-spacing:.3px; }
+  .badge.alt { background:#2e7d32; }
+  h1 { font-family:'Playfair Display',serif; font-weight:900; font-size:37px; line-height:1.05; }
+  .stars { color:#ffb300; font-size:17px; margin:8px 0 4px; letter-spacing:2px; }
+  .sub { font-size:15px; opacity:.95; }
+  .cta { display:flex; gap:10px; margin-top:16px; }
+  .btn { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:800; font-size:16.5px; padding:15px 10px; border-radius:12px; }
+  .btn svg { width:19px; height:19px; fill:currentColor; flex:none; }
+  .call { background:#b3271e; color:#fff; }
+  .dir { background:#fff; color:#7a1f1f; }
+  .dd { background:#fff; color:#c2140a; border:2px solid #eb1700; margin:6px 0 4px; width:100%; }
+  .pills { display:flex; gap:8px; flex-wrap:wrap; padding:14px 16px 2px; max-width:640px; margin:0 auto; }
+  .pills a { flex:none; text-decoration:none; background:#fff; border:1.5px solid #e3d5c5; color:#7a1f1f; font-weight:700; font-size:13.5px; padding:8px 14px; border-radius:999px; }
+  main { max-width:640px; margin:0 auto; padding:6px 16px 0; }
+  h2 { font-family:'Playfair Display',serif; font-size:25px; color:#7a1f1f; margin:26px 0 6px; }
+  .note { font-size:13px; color:#8a7a6d; margin-bottom:8px; }
+  h3.grp { font-size:13.5px; font-weight:800; letter-spacing:1.4px; color:#8a5a00; margin:18px 0 8px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; gap:12px; background:#fff; border:1px solid #eee0cf; border-radius:10px; padding:11px 14px; margin-bottom:7px; }
+  .row .nm { font-weight:700; font-size:15.5px; }
+  .row .ds { display:block; font-weight:400; font-size:12.5px; color:#8a7a6d; margin-top:2px; }
+  .row .pr { font-weight:800; color:#b3271e; font-size:15.5px; white-space:nowrap; }
+  .fav { display:flex; flex-wrap:wrap; gap:7px; }
+  .fav span { background:#fdeeda; border:1px solid #f3d9ae; color:#8a5a00; font-weight:700; font-size:13px; padding:7px 12px; border-radius:999px; }
+  .board { display:grid; grid-template-columns:1fr; gap:10px; }
+  .board figure { background:#fff; border:1px solid #eee0cf; border-radius:12px; overflow:hidden; }
+  .board img { width:100%; height:auto; display:block; }
+  .board figcaption { font-size:12.5px; font-weight:700; padding:8px 10px; color:#7a1f1f; }
+  .quote { background:#fff; border-left:4px solid #b3271e; border-radius:0 10px 10px 0; padding:13px 15px; margin-bottom:10px; font-size:14.5px; }
+  .quote b { display:block; margin-top:6px; color:#7a1f1f; font-size:13px; }
+  .card { background:#fff; border:1px solid #eee0cf; border-radius:14px; padding:16px; margin-top:10px; }
+  .card iframe { width:100%; height:220px; border:0; border-radius:10px; margin-top:10px; }
+  table.hours { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.hours td { padding:6px 2px; border-bottom:1px solid #f3e7d7; }
+  table.hours tr:last-child td { border-bottom:0; }
+  table.hours td:last-child { text-align:right; font-weight:700; }
+  .addr { font-size:15px; font-weight:700; margin-top:4px; }
+  .mapimg { width:100%; height:220px; object-fit:cover; border-radius:10px; margin-top:10px; display:block; }
+  footer { text-align:center; font-size:13px; color:#8a7a6d; padding:26px 16px 8px; }
+  .pitchwrap { max-width:640px; margin:0 auto; padding:0 16px 10px; }
+  .pitch { background:#fff; border:2px solid #b3271e; border-radius:14px; padding:18px 16px; text-align:center; margin-top:6px; }
+  .pitch h3 { font-family:'Playfair Display',serif; color:#7a1f1f; font-size:20px; margin-bottom:6px; }
+  .pitch p { font-size:14px; margin-bottom:8px; }
+  .pitch a { color:#b3271e; font-weight:800; }
+  .sticky { position:fixed; left:0; right:0; bottom:0; display:flex; z-index:50; box-shadow:0 -3px 14px rgba(0,0,0,.25); }
+  .sticky a { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:800; font-size:16px; padding:16px 8px; }
+  .sticky svg { width:18px; height:18px; fill:currentColor; }
+  .sticky .c { background:#b3271e; color:#fff; }
+  .sticky .d { background:#2b2320; color:#fff; }
+</style>
+</head>
+<body>
+<div class="demo">Demo site built by SYNISTR PCs — this is not Milano's Pizza's live website.</div>
+
+<header class="hero">
+  <img class="bg" src="assets/hero.jpg" alt="Fresh pizza">
+  <div class="shade"></div>
+  <div class="inner">
+    <div class="badges"><span class="badge">DELIVERY</span><span class="badge">TAKEOUT</span><span class="badge alt">PHONE ORDERS WELCOME</span></div>
+    <h1>Milano's Pizza</h1>
+    <div class="stars">★★★★☆</div>
+    <p class="sub"><strong>4.2 stars · 138 reviews</strong> · Grandview, Texas</p>
+    <div class="cta">
+      <a class="btn call" href="tel:+18178660008"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call to Order</a>
+      <a class="btn dir" href="https://www.google.com/maps/dir/?api=1&destination=108+S+3rd+St+Grandview+TX+76050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.7 11.3l-9-9c-.4-.4-1-.4-1.4 0l-9 9c-.4.4-.4 1 0 1.4l9 9c.4.4 1 .4 1.4 0l9-9c.4-.4.4-1 0-1.4zM14 14.5V12h-4v3H8v-4c0-.6.4-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>Directions</a>
+    </div>
+  </div>
+</header>
+
+<nav class="pills">
+  <a href="#menu">Menu</a><a href="#specials">Board Specials</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; Location</a><a href="https://www.facebook.com/milanospizzagrandview" target="_blank" rel="noopener">Facebook</a>
+</nav>
+
+<main>
+  <h2>Grandview Favorites</h2>
+  <div class="fav"><span>Cinnamon Pizza</span><span>Nutella Pizza</span><span>Chicken Alfredo Pizza</span><span>Milano's Supreme</span><span>Hawaiian</span><span>Apple Pizza</span><span>Meat Combo</span><span>BBQ Chicken Pizza</span></div>
+
+  <h2 id="menu">Menu</h2>
+  <p class="note">Call (817) 866-0008 to order. Sizes and prices can change — call to confirm.</p>
+  <h3 class="grp">PIZZAS</h3>
+  <div class="row"><span class="nm">Cheese Pizza<span class="ds">Large 14-inch</span></span><span class="pr">$15.99</span></div>
+  <div class="row"><span class="nm">One Topping Pizza<span class="ds">Large 14-inch · Medium $15.99</span></span><span class="pr">$17.99</span></div>
+  <div class="row"><span class="nm">Milano's Supreme</span><span class="pr">from $12.99</span></div>
+  <div class="row"><span class="nm">BBQ Chicken Pizza</span><span class="pr">from $13.99</span></div>
+  <div class="row"><span class="nm">Meat Combo</span><span class="pr">from $13.99</span></div>
+  <div class="row"><span class="nm">Philly Cheese Steak Pizza</span><span class="pr">from $13.99</span></div>
+  <div class="row"><span class="nm">Chicken Alfredo Pizza</span><span class="pr">from $13.99</span></div>
+  <div class="row"><span class="nm">Hawaiian Pizza</span><span class="pr">from $13.99</span></div>
+  <h3 class="grp">PASTA</h3>
+  <div class="row"><span class="nm">Chicken Alfredo Pasta</span><span class="pr">$12.99</span></div>
+  <div class="row"><span class="nm">Spaghetti with Meatballs</span><span class="pr">$12.99</span></div>
+  <div class="row"><span class="nm">Chicken Parmigiana</span><span class="pr">$12.99</span></div>
+  <div class="row"><span class="nm">Manicotti</span><span class="pr">$12.99</span></div>
+  <div class="row"><span class="nm">Cheese Ravioli</span><span class="pr">$12.99</span></div>
+  <h3 class="grp">STARTERS &amp; SALADS</h3>
+  <div class="row"><span class="nm">Mozzarella Sticks</span><span class="pr">$11.99</span></div>
+  <div class="row"><span class="nm">Wings</span><span class="pr">$12.99–$13.99</span></div>
+  <div class="row"><span class="nm">Salads</span><span class="pr">$7.99–$8.99</span></div>
+  <h3 class="grp">DESSERTS &amp; DRINKS</h3>
+  <div class="row"><span class="nm">Cinnamon Pizza</span><span class="pr">$9.99</span></div>
+  <div class="row"><span class="nm">Apple Pizza</span><span class="pr">$9.99</span></div>
+  <div class="row"><span class="nm">Nutella Pizza</span><span class="pr">$10.99</span></div>
+  <div class="row"><span class="nm">Cheesecake</span><span class="pr">$4.59</span></div>
+  <div class="row"><span class="nm">2-Liter Soda</span><span class="pr">$3.99</span></div>
+  <a class="btn dd" href="https://www.doordash.com/store/LITTLE--MILANO-S-PIZZA-LLC-34669647/71642353" target="_blank" rel="noopener">Order on DoorDash — Delivery or Pickup</a>
+
+  <h2 id="specials">From the Board Inside the Shop</h2>
+  <p class="note">Milano's also runs home-style board specials — breakfast in the morning, plates at lunch.</p>
+  <div class="row"><span class="nm">Breakfast Tacos<span class="ds">Bacon, sausage, or ham</span></span><span class="pr">$4.99</span></div>
+  <div class="row"><span class="nm">Chicken Fried Chicken<span class="ds">With your choice of 3 sides</span></span><span class="pr">$11.99</span></div>
+  <div class="row"><span class="nm">Meatloaf Plate<span class="ds">With your choice of 3 sides</span></span><span class="pr">$11.99</span></div>
+  <div class="row"><span class="nm">Personal Pizza with Salad</span><span class="pr">$10.99</span></div>
+  <div class="row"><span class="nm">Philly Cheese Steak Sandwich<span class="ds">With chips</span></span><span class="pr">$9.99</span></div>
+  <div class="row"><span class="nm">Frito Pie</span><span class="pr">$8.99</span></div>
+  <div class="board">
+    <figure><a href="#" onclick="openLB(this);return false;"><img src="assets/board-1.jpg" alt="Milano's specials board — chicken fried chicken and breakfast"></a><figcaption>Tap to enlarge — tap the photo again inside to zoom</figcaption></figure>
+    <figure><a href="#" onclick="openLB(this);return false;"><img src="assets/board-2.jpg" alt="Milano's breakfast and lunch board"></a><figcaption>Breakfast &amp; lunch board — tap to enlarge</figcaption></figure>
+  </div>
+
+  <h2 id="reviews">What Neighbors Say</h2>
+  <div class="quote">"We stopped in for a bite coming home from Dallas. Employees were nice and friendly. Food was really good."<b>— Christopher</b></div>
+  <div class="quote">"This small shop cranks out some big flavor. Pickup was fast and easy and our food was hot and fresh. The pies were well baked… We really enjoyed our order from Milano's and will definitely be back for more!"<b>— James W.</b></div>
+  <div class="quote">"The Chicken Alfredo was AMAZING! It was the best alfredo I have ever had!"<b>— Amanda S.</b></div>
+  <div class="quote">"The Philly cheese steak pizza was amazing! I'd highly recommend it to anyone. You could tell they used the freshest ingredients."<b>— Logan D.</b></div>
+
+  <h2 id="visit">Hours &amp; Location</h2>
+  <div class="card">
+    <table class="hours">
+      <tr><td>Monday – Thursday</td><td>11 AM – 9 PM</td></tr>
+      <tr><td>Friday – Saturday</td><td>11 AM – 10 PM</td></tr>
+      <tr><td>Sunday</td><td>11 AM – 8:30 PM</td></tr>
+    </table>
+    <p class="addr">108 S 3rd St, Grandview, TX 76050 · <a href="tel:+18178660008" style="color:inherit">(817) 866-0008</a></p>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=108+S+3rd+St+Grandview+TX+76050" target="_blank" rel="noopener"><img class="mapimg" src="assets/map.jpg" alt="Map — Milano's Pizza, 108 S 3rd St, Grandview"></a><p style="font-size:12.5px;font-weight:700;margin-top:6px;opacity:.75">Tap the map for directions</p>
+  </div>
+</main>
+
+<footer>Milano's Pizza · 108 S 3rd St, Grandview, TX 76050 · (817) 866-0008</footer>
+
+<div class="pitchwrap">
+  <div class="pitch">
+    <h3>Like this site? It's yours.</h3>
+    <p>This demo was built for Milano's Pizza by <strong>SYNISTR PCs</strong>. Your full site — your photos, your menu, your domain — is <strong>$499 flat</strong> ($250 to start, $249 at launch).</p>
+    <p><a href="https://synistrpcs.com">synistrpcs.com</a> · <a href="tel:+12543246226">(254) 324-6226</a></p>
+  </div>
+</div>
+
+<div class="sticky">
+  <a class="c" href="tel:+18178660008"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call to Order</a>
+  <a class="d" href="https://www.google.com/maps/dir/?api=1&destination=108+S+3rd+St+Grandview+TX+76050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.7 11.3l-9-9c-.4-.4-1-.4-1.4 0l-9 9c-.4.4-.4 1 0 1.4l9 9c.4.4 1 .4 1.4 0l9-9c.4-.4.4-1 0-1.4zM14 14.5V12h-4v3H8v-4c0-.6.4-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>Directions</a>
+</div>
+<div id="lb" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:99;overflow:auto;padding:14px" onclick="this.style.display='none'"><p style="color:#fff;text-align:center;font-size:13px;font-weight:700;margin-bottom:10px">Tap the photo to zoom in or out &middot; tap anywhere else to close</p><img id="lbimg" style="width:100%;display:block;margin:0 auto;border-radius:8px" alt="Milano's menu board, full size" onclick="event.stopPropagation();this.style.width=(this.style.width==='240%')?'100%':'240%';"></div><script>function openLB(a){var i=a.querySelector("img");var lb=document.getElementById("lb");var im=document.getElementById("lbimg");im.src=i.src;im.style.width="100%";lb.style.display="block";lb.scrollTop=0;}</script>
+</body>
+</html>
