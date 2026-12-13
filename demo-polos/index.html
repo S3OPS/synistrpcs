@@ -7,6 +7,7 @@
 <title>Polo's Pizza — Hubbard, TX | Pizza, Italian, Mexican & American</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family:'Plus Jakarta Sans',sans-serif; background:#fff9f0; color:#33241c; padding-bottom:78px; }
@@ -35,12 +36,13 @@
   .row { background:#fff; border:1px solid #f0dfc8; border-radius:10px; padding:11px 14px; margin-bottom:7px; font-weight:700; font-size:15.5px; }
   .row span { display:block; font-weight:400; font-size:12.5px; color:#97826f; margin-top:2px; }
   .tiles { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  .tiles .row { margin-bottom:0; text-align:center; padding:13px 8px; display:flex; flex-direction:column; align-items:center; gap:3px; }
+  .tiles .row { margin-bottom:0; text-align:center; padding:13px 8px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; }
+  .tiles .row:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .tiles .row .fav { display:block; font-size:10.5px; font-weight:800; letter-spacing:.8px; color:#8c1d18; }
   .tiles .row .pr { display:block; font-weight:800; font-size:14.5px; color:#c1271b; }
   .quote { background:#fff; border-left:4px solid #c1271b; border-radius:0 10px 10px 0; padding:13px 15px; margin-bottom:10px; font-size:14.5px; }
   .quote b { display:block; margin-top:6px; color:#8c1d18; font-size:13px; }
   .card { background:#fff; border:1px solid #f0dfc8; border-radius:14px; padding:16px; margin-top:10px; }
-  .card iframe { width:100%; height:220px; border:0; border-radius:10px; margin-top:10px; }
   table.hours { width:100%; border-collapse:collapse; font-size:14.5px; }
   table.hours td { padding:6px 2px; border-bottom:1px solid #f6ead6; }
   table.hours tr:last-child td { border-bottom:0; }
@@ -85,16 +87,16 @@
 
 <main>
   <h2 id="menu">From the Kitchen</h2>
-  <p class="note">One kitchen, three cravings — pizza, Italian plates, and Mexican &amp; American favorites. Call to order — (254) 576-2525.</p>
+  <p class="note">One kitchen, three cravings — pizza, Italian plates, and Mexican &amp; American favorites. Call to order — <a href="tel:+12545762525" style="color:#8c1d18;font-weight:700">(254) 576-2525</a>.</p>
 
   <h3 class="grp">PIZZAS</h3>
   <div class="tiles">
-  <div class="row">Alfredo Pizza<span class="pr">$14.99</span></div>
+  <div class="row">Alfredo Pizza<span class="fav">★ Local Favorite</span><span class="pr">$14.99</span></div>
   <div class="row">The Special<span class="pr">$15.99</span></div>
   <div class="row">Meat Lovers<span class="pr">$15.99</span></div>
   <div class="row">Hawaiian<span class="pr">$13.99</span></div>
   <div class="row">Taco Pizza<span class="pr">$13.99</span></div>
-  <div class="row">Stromboli<span class="pr">$10.99</span></div>
+  <div class="row">Stromboli<span class="fav">★ Local Favorite</span><span class="pr">$10.99</span></div>
   </div>
 
   <h3 class="grp">ITALIAN PLATES</h3>
@@ -112,10 +114,11 @@
   <div class="row">Hamburgers<span class="pr">$8.99</span></div>
   </div>
 
+  <p class="note" style="background:#fdf3e3;border:1px solid #e5cf9f;border-radius:10px;padding:10px 12px;margin-top:12px">Homemade sauces &amp; daily specials — call <a href="tel:+12545762525" style="color:#8c1d18;font-weight:700">(254) 576-2525</a> to hear what's cooking today.</p>
+
   <h2 id="reviews">What Hubbard Says</h2>
-  <div class="quote">"Best pizza around — the Alfredo pizza is the one to get."<b>— Justin Crabtree</b></div>
-  <div class="quote">"Great food and friendly service every time we go."<b>— Meredith Tinsley</b></div>
-  <div class="quote">"Wonderful small-town spot. Polo and Myra make you feel like family."<b>— Melissa P.</b></div>
+  <div class="quote">"The pizza was a piece of art… Hubbard has itself a little gem."<b>— Justin Crabtree</b></div>
+  <div class="quote">"The Stromboli was amazing!! The portions are extremely generous…"<b>— Meredith Tinsley</b></div>
 
   <h2 id="visit">Hours &amp; Location</h2>
   <div class="card">
@@ -126,11 +129,11 @@
       <tr><td>Sunday</td><td>11 AM – 8 PM</td></tr>
     </table>
     <p class="addr">205 N Magnolia Ave, Hubbard, TX 76648 · <a href="tel:+12545762525" style="color:inherit">(254) 576-2525</a></p>
-    <a href="https://www.google.com/maps/dir/?api=1&destination=205+N+Magnolia+Ave+Hubbard+TX+76648" target="_blank" rel="noopener"><img class="mapimg" src="assets/map.jpg" alt="Map — Polo's Pizza, 205 N Magnolia Ave, Hubbard"></a><p style="font-size:12.5px;font-weight:700;margin-top:6px;opacity:.75">Tap the map for directions</p>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=205+N+Magnolia+Ave+Hubbard+TX+76648" target="_blank" rel="noopener"><img class="mapimg" loading="lazy" src="assets/map.jpg" alt="Map — Polo's Pizza, 205 N Magnolia Ave, Hubbard"></a><p style="font-size:12.5px;font-weight:700;margin-top:6px;opacity:.75">Tap the map for directions</p>
   </div>
 </main>
 
-<footer>Polo's Pizza · 205 N Magnolia Ave, Hubbard, TX 76648 · (254) 576-2525</footer>
+<footer>Polo's Pizza · 205 N Magnolia Ave, Hubbard, TX 76648 · <a href="tel:+12545762525" style="color:inherit;text-decoration:none">(254) 576-2525</a></footer>
 
 <div class="pitchwrap">
   <div class="pitch">
