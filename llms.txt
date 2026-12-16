@@ -17,3 +17,5 @@
 - [Sponsor a Senior & PC Trade-In](https://synistrpcs.com/sponsor.html): Community sponsorship tiers ($25, $50, $99, $139, $175, $250) funding computer repairs for Hill County seniors & veterans, plus PC trade-in program.
 - [Free E-Waste Pickup & Reuse](https://synistrpcs.com/ewaste.html): Free pickup within 25 miles, secure drive wiping, responsible disposal, free personal file recovery before wiping donated PCs, and community reuse.
 - [Pay Online](https://synistrpcs.com/pay.html): Streamlined Stripe checkout selector for Everyday services, Gaming PCs, and Websites (deposit, launch balance, full payment, and Care Plan).
+- [Hillsboro Computer Repair](https://synistrpcs.com/hillsboro-computer-repair.html): Dedicated flat-rate computer repair, virus removal, data recovery, and free pickup/drop-off page for Hillsboro, Abbott, Aquilla, Itasca, and Hill County, TX.
+- [Hill County Tech & Pricing Guides](https://synistrpcs.com/guides.html): 5 plain-English local guides covering slow laptop fixes, flat repair pricing in Whitney & Hillsboro, free e-waste drive wiping, custom vs. prebuilt gaming PCs, and small-business websites.

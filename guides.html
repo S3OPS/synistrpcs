@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://synistrpcs.com/guides.html">
+<link rel="icon" href="https://synistrpcs.com/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="https://synistrpcs.com/synistr-logo.png">
+<link rel="apple-touch-icon" href="https://synistrpcs.com/synistr-logo.png">
+<meta name="theme-color" content="#050507">
+<title>Local Computer &amp; Tech Guides | SYNISTR PCs — Hill County</title>
+<meta name="description" content="Plain-English guides for Whitney &amp; Hillsboro, TX: slow laptop fixes, flat repair pricing, free e-waste drive wiping, gaming PCs, and small business websites.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNISTR PCs">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://synistrpcs.com/guides.html">
+<meta property="og:title" content="Local Computer &amp; Tech Guides | SYNISTR PCs — Hill County">
+<meta property="og:description" content="Plain-English guides for Whitney &amp; Hillsboro, TX: slow laptop fixes, flat repair pricing, free e-waste drive wiping, gaming PCs, and small business websites.">
+<meta property="og:image" content="https://synistrpcs.com/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SYNISTR PCs — Flat-Rate Computer Repair, Gaming PCs &amp; Local Websites in Whitney &amp; Hillsboro, TX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Local Computer &amp; Tech Guides | SYNISTR PCs — Hill County">
+<meta name="twitter:description" content="Plain-English guides for Whitney &amp; Hillsboro, TX: slow laptop fixes, flat repair pricing, free e-waste drive wiping, gaming PCs, and small business websites.">
+<meta name="twitter:image" content="https://synistrpcs.com/og-card.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #050507;
+  --surface: #0b0e11;
+  --surface-2: #11161c;
+  --border: rgba(255,255,255,0.09);
+  --border-em: rgba(16,185,129,0.32);
+  --text: #f4f5f7;
+  --muted: #9ca3af;
+  --emerald: #10b981;
+  --emerald-bright: #2bff7d;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--bg); color: var(--text); overflow-x: clip; }
+body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+a { color: var(--emerald-bright); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+/* Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 90;
+  background: rgba(5,5,7,0.88); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-in {
+  max-width: 1120px; margin: 0 auto; padding: 12px 22px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; letter-spacing: 0.04em; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border-em); }
+.brand span { color: var(--emerald-bright); }
+.nav-links { display: flex; align-items: center; gap: 20px; }
+.nav-links a { color: #d1d5db; font-size: 14px; font-weight: 500; text-decoration: none; transition: color .15s; }
+.nav-links a:hover, .nav-links a.active { color: var(--emerald-bright); }
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--emerald); color: #04120b !important;
+  font-weight: 700; font-size: 13px; padding: 8px 14px; border-radius: 10px;
+  text-decoration: none !important; transition: transform .15s, background .15s;
+}
+.nav-cta:hover { background: var(--emerald-bright); transform: translateY(-1px); }
+.menu-btn {
+  display: none; background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+  color: var(--text); padding: 8px 12px; border-radius: 9px; font-family: var(--font-mono); font-size: 13px; cursor: pointer;
+}
+.mobile-drawer {
+  display: none; position: fixed; inset: 58px 0 0 0; z-index: 85;
+  background: rgba(5,5,7,0.97); backdrop-filter: blur(16px); padding: 24px 22px;
+  flex-direction: column; gap: 14px; border-top: 1px solid var(--border);
+}
+.mobile-drawer.open { display: flex; }
+.mobile-drawer a {
+  color: var(--text); font-size: 17px; font-weight: 600; padding: 12px 14px;
+  border-radius: 12px; background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+}
+.mobile-drawer a.active { border-color: var(--border-em); color: var(--emerald-bright); }
+
+/* Hero */
+.hero {
+  position: relative; padding: 68px 0 52px;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(43,255,125,0.12), transparent 44%),
+    radial-gradient(circle at 14% 80%, rgba(16,185,129,0.09), transparent 46%);
+  border-bottom: 1px solid var(--border);
+}
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-mono); font-size: 12px; color: var(--emerald-bright);
+  background: rgba(16,185,129,0.1); border: 1px solid var(--border-em);
+  padding: 6px 13px; border-radius: 999px; margin-bottom: 18px;
+}
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald-bright); box-shadow: 0 0 10px var(--emerald-bright); }
+h1 {
+  font-family: var(--font-display); font-size: clamp(32px, 5vw, 54px);
+  line-height: 1.08; letter-spacing: -0.025em; margin-bottom: 16px; max-width: 840px;
+}
+h1 .hl { color: var(--emerald-bright); }
+.hero-sub { font-size: 18px; color: #c7cdd4; max-width: 720px; margin-bottom: 26px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 13px 20px; border-radius: 12px; font-weight: 700; font-size: 15px;
+  text-decoration: none !important; transition: transform .15s, background .15s; cursor: pointer; border: none;
+}
+.btn-primary { background: var(--emerald); color: #04120b; }
+.btn-primary:hover { background: var(--emerald-bright); transform: translateY(-1px); }
+.btn-ghost { background: rgba(255,255,255,0.05); color: var(--text); border: 1px solid var(--border); }
+.btn-ghost:hover { border-color: var(--border-em); color: var(--emerald-bright); }
+
+/* Sections & Cards */
+section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+.eyebrow {
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--emerald); margin-bottom: 8px;
+}
+h2 { font-family: var(--font-display); font-size: clamp(24px, 3.4vw, 34px); line-height: 1.15; margin-bottom: 12px; }
+.sec-lead { color: var(--muted); max-width: 720px; margin-bottom: 28px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 10px;
+}
+.card:hover { border-color: var(--border-em); }
+.price-tag {
+  font-family: var(--font-mono); font-size: 22px; font-weight: 700; color: var(--emerald-bright);
+}
+.card h3 { font-family: var(--font-display); font-size: 19px; line-height: 1.25; }
+.card p { color: #b8c0c8; font-size: 14.5px; }
+.town-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.chip {
+  font-family: var(--font-mono); font-size: 12.5px; color: #e5e7eb;
+  background: rgba(16,185,129,0.08); border: 1px solid var(--border-em);
+  padding: 7px 12px; border-radius: 999px;
+}
+
+/* Guides / Articles */
+.jump-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.jump-bar a {
+  font-family: var(--font-mono); font-size: 12.5px; color: var(--text);
+  background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+  padding: 8px 13px; border-radius: 10px; text-decoration: none;
+}
+.jump-bar a:hover { border-color: var(--border-em); color: var(--emerald-bright); }
+.guide-article {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 18px; padding: 30px; margin-bottom: 26px;
+}
+.guide-meta {
+  font-family: var(--font-mono); font-size: 12px; color: var(--emerald);
+  text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px;
+}
+.guide-article h2 { font-size: clamp(22px, 3vw, 28px); margin-bottom: 14px; }
+.guide-article p { color: #cdd3da; margin-bottom: 14px; font-size: 15.5px; }
+.guide-article ul { margin: 12px 0 18px 20px; color: #cdd3da; display: flex; flex-direction: column; gap: 8px; }
+.guide-article li strong { color: #ffffff; }
+.guide-cta {
+  margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+
+/* Contact Form */
+.form-box {
+  background: var(--surface); border: 1px solid var(--border-em);
+  border-radius: 18px; padding: 26px; max-width: 720px;
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+label { display: block; font-size: 13px; font-weight: 600; color: #d1d5db; margin-bottom: 6px; }
+input, select, textarea {
+  width: 100%; background: var(--bg); color: var(--text);
+  border: 1px solid var(--border); border-radius: 10px; padding: 11px 13px;
+  font-family: var(--font-body); font-size: 15px;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--emerald-bright); }
+textarea { min-height: 96px; resize: vertical; margin-bottom: 14px; }
+
+/* Footer */
+footer { padding: 34px 0 46px; color: var(--muted); font-size: 13.5px; }
+.foot-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.foot-links a { color: #9ca3af; }
+.foot-links a:hover { color: var(--emerald-bright); }
+
+@media (max-width: 720px) {
+  .nav-links { display: none; }
+  .menu-btn { display: inline-flex; }
+  .grid-3, .grid-2, .form-grid { grid-template-columns: 1fr; }
+  .hero { padding: 44px 0 38px; }
+  section { padding: 40px 0; }
+  .guide-article { padding: 20px; }
+  .btn-row .btn { width: 100%; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://synistrpcs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Local Tech Guides",
+          "item": "https://synistrpcs.com/guides.html"
+        }
+      ]
+    },
+    {
+      "@type": "Blog",
+      "name": "SYNISTR PCs Hill County Tech & Pricing Guides",
+      "url": "https://synistrpcs.com/guides.html",
+      "description": "Straightforward computer repair pricing, slow laptop fixes, free Hill County e-waste recycling, custom gaming PC advice, and small-business website guides for Whitney & Hillsboro, TX.",
+      "publisher": {
+        "@id": "https://synistrpcs.com/#business"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Why Is My Windows Laptop So Slow? 5 Signs a $139 Tune-Up Beats Buying a New PC",
+          "url": "https://synistrpcs.com/guides.html#slow-laptop",
+          "datePublished": "2026-12-16"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Computer Repair Prices in Whitney & Hillsboro, TX: What Should You Actually Pay?",
+          "url": "https://synistrpcs.com/guides.html#repair-prices",
+          "datePublished": "2026-12-16"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Where to Recycle Old Computers & Safely Wipe Hard Drives for Free in Hill County, TX",
+          "url": "https://synistrpcs.com/guides.html#ewaste-hill-county",
+          "datePublished": "2026-12-16"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Custom Gaming PC vs. Store-Bought Prebuilt: What Your Budget Actually Gets You",
+          "url": "https://synistrpcs.com/guides.html#gaming-pc-vs-prebuilt",
+          "datePublished": "2026-12-16"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Why Hill County Small Businesses Don't Need a $300/Month Website Agency",
+          "url": "https://synistrpcs.com/guides.html#local-websites",
+          "datePublished": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<nav class="topbar" aria-label="Main navigation">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <img src="https://synistrpcs.com/synistr-logo.png" alt="SYNISTR PCs logo" width="32" height="32">
+      SYNISTR <span>PCs</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home & Repair</a>
+      <a href="gaming.html">Gaming PCs</a>
+      <a href="websites.html">Websites</a>
+      <a href="sponsor.html">Sponsor</a>
+      <a href="ewaste.html">E-Waste</a>
+      <a href="guides.html" class=active aria-current=page>Guides</a>
+      <a href="pay.html">Pay</a>
+      <a class="nav-cta" href="tel:+12543246226">(254) 324-6226</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileDrawer">MENU</button>
+  </div>
+</nav>
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="index.html">Home & Repair</a>
+  <a href="gaming.html">Gaming PCs</a>
+  <a href="websites.html">Websites</a>
+  <a href="sponsor.html">Sponsor</a>
+  <a href="ewaste.html">E-Waste</a>
+  <a href="guides.html" class=active>Guides</a>
+  <a href="pay.html">Pay</a>
+  <a href="tel:+12543246226" style="background:var(--emerald);color:#04120b;text-align:center;">Call or Text (254) 324-6226</a>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="pill"><span class="dot"></span> Hill County Tech Guides · Whitney &amp; Hillsboro, TX</div>
+    <h1>Straight Answers Before You <span class="hl">Spend a Dime.</span></h1>
+    <p class="hero-sub">Five short, no-jargon local guides covering the exact questions Whitney and Hillsboro neighbors ask before fixing a slow laptop, recycling an old PC, buying a gaming rig, or building a business website.</p>
+    <div class="jump-bar">
+      <a href="#slow-laptop">1. Slow Laptop Fix</a>
+      <a href="#repair-prices">2. Local Repair Prices</a>
+      <a href="#ewaste-hill-county">3. Free E-Waste &amp; Wiping</a>
+      <a href="#gaming-pc-vs-prebuilt">4. Custom vs. Prebuilt Gaming PC</a>
+      <a href="#local-websites">5. Small Business Websites</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <article class="guide-article" id="slow-laptop">
+      <div class="guide-meta">Guide 01 · Computer Repair · Whitney &amp; Hillsboro, TX</div>
+      <h2>Why Is My Windows Laptop So Slow? 5 Signs a $139 Tune-Up Beats Buying a New PC</h2>
+      <p>Most home laptops in Whitney and Hillsboro don't actually "wear out" after three or four years—they get buried under background startup programs, expired antivirus trials, browser extensions, and Windows update bloat. Before dropping $500–$800 on a replacement machine, check these five signs:</p>
+      <ul>
+        <li><strong>It takes 2–5 minutes just to reach the desktop:</strong> Usually caused by dozens of apps launching automatically at startup or an aging mechanical hard drive.</li>
+        <li><strong>Your fan runs loud even with one tab open:</strong> Background updaters, bloatware, or adware are chewing through CPU cycles.</li>
+        <li><strong>Chrome or Edge freezes when opening email or banking:</strong> Bloated extensions and corrupted browser caches drag down even decent processors.</li>
+        <li><strong>Pop-ups tell you your "PC is infected":</strong> Those are almost always browser notification scams—not a broken computer.</li>
+        <li><strong>The screen, keyboard, and hinges are still solid:</strong> If the physical hardware is in good shape, a clean tune-up (or an inexpensive SSD upgrade with zero parts markup) makes it feel brand new.</li>
+      </ul>
+      <p>At SYNISTR PCs, a <strong>Speed Rescue ($139 flat)</strong> cleans out startup clutter and optimizes Windows while leaving 100% of your photos, documents, and programs untouched. (If pop-ups or malware are the culprit, <strong>Virus &amp; Malware Removal is $119 flat</strong>.)</p>
+      <div class="guide-cta">
+        <span style="color:var(--muted);font-size:14px;">Not sure which one you need? Full diagnostic is $35 flat (credited toward the fix).</span>
+        <a class="btn btn-primary" href="index.html#diagnostic">Run the Quick Symptom Check</a>
+      </div>
+    </article>
+
+    <article class="guide-article" id="repair-prices">
+      <div class="guide-meta">Guide 02 · Transparent Pricing · Hill County</div>
+      <h2>Computer Repair Prices in Whitney &amp; Hillsboro, TX: What Should You Actually Pay?</h2>
+      <p>Big-box counters and out-of-town shops love hourly billing ($95–$145/hour) plus 30%–50% markups on replacement drives—so a simple tune-up or data transfer turns into a $350 surprise bill. You shouldn't have to guess what a repair costs before handing over your laptop.</p>
+      <ul>
+        <li><strong>Full Diagnostic — $35 flat:</strong> Pinpoints the exact issue and gives you an honest yes/no on whether it's worth fixing. Credited 100% toward the job if you proceed.</li>
+        <li><strong>Virus &amp; Malware Removal — $119 flat:</strong> Full cleanup of adware, hijackers, and malicious extensions.</li>
+        <li><strong>Speed Rescue Tune-Up — $139 flat:</strong> Deep performance overhaul for sluggish Windows PCs without deleting your files.</li>
+        <li><strong>Never Lose Your Photos Backup — $99 flat:</strong> Hands-off photo &amp; document backup setup so a dead drive never erases family memories.</li>
+        <li><strong>Data Recovery — $129 flat (Free Look First):</strong> $0 if nothing can be recovered.</li>
+        <li><strong>New PC, Zero Pain — $159 flat:</strong> Complete new-computer setup and file transfer ($79.50 or $0 with qualifying working PC trade-in).</li>
+      </ul>
+      <p>Every price is agreed up front, travel is <strong>free within 25 miles of Whitney</strong> (including all of Hillsboro and Lake Whitney), and you can pay by Cash, Cash App, Tap to Pay on Mobile, or card online.</p>
+      <div class="guide-cta">
+        <span style="color:var(--muted);font-size:14px;">See every flat rate in one place or pay after approval.</span>
+        <a class="btn btn-primary" href="pay.html">View All Flat Rates</a>
+      </div>
+    </article>
+
+    <article class="guide-article" id="ewaste-hill-county">
+      <div class="guide-meta">Guide 03 · Privacy &amp; Community Reuse · Hill County, TX</div>
+      <h2>Where to Recycle Old Computers &amp; Safely Wipe Hard Drives for Free in Hill County, TX</h2>
+      <p>Most people keep three or four old laptops stacked in a closet for one reason: they don't want their tax returns, passwords, or family photos ending up on a stranger's desk—and tossing electronics in the trash puts lead and lithium batteries into Texas landfills.</p>
+      <ul>
+        <li><strong>100% Free Local Pickup:</strong> SYNISTR PCs picks up old desktops, laptops, monitors, and dead PC hardware free anywhere within 25 miles of Whitney and Hillsboro.</li>
+        <li><strong>Secure Drive Wiping:</strong> Every working drive is securely wiped before reuse; dead drives are pulled and rendered unreadable.</li>
+        <li><strong>Free File Recovery Before Wiping:</strong> Have old family photos trapped on a donated computer you can't boot anymore? Let me know at pickup—I recover and return your personal files free of charge before wiping the drive.</li>
+        <li><strong>Community Loop:</strong> Working machines get refurbished and routed to Hill County seniors, veterans, and neighbors in need through our Sponsor a Senior program.</li>
+      </ul>
+      <div class="guide-cta">
+        <span style="color:var(--muted);font-size:14px;">Schedule a free doorstep pickup in Whitney, Hillsboro, or Lake Whitney.</span>
+        <a class="btn btn-primary" href="ewaste.html">Book Free E-Waste Pickup</a>
+      </div>
+    </article>
+
+    <article class="guide-article" id="gaming-pc-vs-prebuilt">
+      <div class="guide-meta">Guide 04 · Custom Gaming PCs · Whitney &amp; Hillsboro, TX</div>
+      <h2>Custom Gaming PC vs. Store-Bought Prebuilt: What Your Budget Actually Gets You</h2>
+      <p>Walk into a retail store or browse big online prebuilts and you'll see flashy RGB fans paired with a bare-minimum power supply, single-stick RAM, loud stock cooling, and a $250–$400 hidden markup. Worse, many big-box prebuilts use proprietary motherboards and cases that block future upgrades.</p>
+      <ul>
+        <li><strong>Zero Parts Markup:</strong> For <strong>$49</strong>, I build you a verified, compatibility-checked custom parts list (AM4 DDR4 for maximum value or AM5 DDR5 for long-term upgradeability). You buy every part directly in your own name and keep full manufacturer warranties.</li>
+        <li><strong>$100 Flat Build &amp; Tune:</strong> Once your boxes arrive, I assemble the rig, route cables cleanly, update BIOS, enable XMP/EXPO memory speeds, install drivers, and stress-test thermals—<strong>$149 total flat labor</strong>.</li>
+        <li><strong>Local Support Right Here in Hill County:</strong> No shipping a 35-pound glass tower across the country when you want to add storage or upgrade a GPU later.</li>
+      </ul>
+      <div class="guide-cta">
+        <span style="color:var(--muted);font-size:14px;">Compare AM4 vs. AM5 and check real build specs on the bench.</span>
+        <a class="btn btn-primary" href="gaming.html">Explore Custom Gaming PCs</a>
+      </div>
+    </article>
+
+    <article class="guide-article" id="local-websites">
+      <div class="guide-meta">Guide 05 · Small Business Websites · Hill County, TX</div>
+      <h2>Why Hill County Small Businesses Don't Need a $300/Month Website Agency</h2>
+      <p>Local plumbers, HVAC techs, barbers, mobile mechanics, and family shops in Whitney and Hillsboro get pitched $2,500–$4,000 agency websites plus $250–$350/month "maintenance" retainers—and if they cancel, the agency keeps the domain and pulls the site offline.</p>
+      <ul>
+        <li><strong>Flat Pricing You Own Outright:</strong> <strong>$499 flat</strong> for a fast, custom-built site up to 5 pages (<strong>$599</strong> with online booking). Your domain stays in your name and all logins belong to you.</li>
+        <li><strong>Fair 50/50 Payment Terms:</strong> Half up front ($250 or $300 deposit) to start, and you only pay the remaining balance ($249 or $299) <strong>after you review and approve the finished site</strong> before it goes live.</li>
+        <li><strong>Zero Forced Retainers:</strong> Want hands-off updates and tweaks? Our optional Care Plan is just <strong>$29/month</strong>—cancel anytime, and your website still stays yours.</li>
+      </ul>
+      <div class="guide-cta">
+        <span style="color:var(--muted);font-size:14px;">Preview live local business demos on desktop and phone right now.</span>
+        <a class="btn btn-primary" href="websites.html">Try the Live Website Studio</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <strong style="color:var(--text);font-family:var(--font-display);letter-spacing:0.06em;">SYNISTR <span style="color:var(--emerald-bright);">PCs</span></strong>
+      <span style="margin-left:10px;">Whitney &amp; Hillsboro, TX · Free travel within 25 miles</span>
+    </div>
+    <div class="foot-links">
+      <a href="index.html">Home &amp; Repair</a>
+      <a href="gaming.html">Gaming PCs</a>
+      <a href="websites.html">Websites</a>
+      <a href="sponsor.html">Sponsor a Senior</a>
+      <a href="ewaste.html">E-Waste</a>
+      <a href="guides.html">Local Guides</a>
+      <a href="hillsboro-computer-repair.html">Hillsboro Repair</a>
+      <a href="pay.html">Pay Online</a>
+      <a href="tel:+12543246226">(254) 324-6226</a>
+      <a href="mailto:pablo@synistrpcs.com">pablo@synistrpcs.com</a>
+    </div>
+  </div>
+</footer>
+<script>
+const btn = document.getElementById('menuBtn');
+const drawer = document.getElementById('mobileDrawer');
+if (btn && drawer) {
+  btn.addEventListener('click', () => {
+    const open = drawer.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'CLOSE' : 'MENU';
+  });
+}
+</script>
+</body>
+</html>
