@@ -2374,6 +2374,87 @@
             },
             "price": "0",
             "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Memory (RAM) Install"
+            },
+            "price": "25",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Graphics Card Install"
+            },
+            "price": "40",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Air Cooler Install"
+            },
+            "price": "45",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Processor Install"
+            },
+            "price": "55",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Power Supply Install"
+            },
+            "price": "60",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AIO Liquid Cooler Install"
+            },
+            "price": "65",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Case Swap"
+            },
+            "price": "85",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Motherboard Replacement (Same Platform)"
+            },
+            "price": "95",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "DDR5 Platform Jump Labor"
+            },
+            "price": "110",
+            "priceCurrency": "USD"
           }
         ]
       }
@@ -2453,6 +2534,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Data Recovery ($129) starts with a free honest look and is $0 if no files can be recovered —physically clicking or dead drives need a specialist clean-room lab, and I'll tell you that up front. Locked Out ($75) is strictly for owners of the computer (verified with a written drop-off receipt)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I need more than one part installed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One visit, one teardown: the biggest install is full price, every other install in the same visit is half its listed price, and the labor total rounds up to the nearest $5. Example: graphics card ($40) + memory ($25) in one visit = $40 + $12.50 = $52.50, rounded up to $55 total."
           }
         }
       ]
@@ -2752,7 +2841,7 @@
         <ul>
           <li>Junk files, bloatware &amp; startup clutter stripped</li>
           <li>Full speed tune-up — <strong>files &amp; photos stay untouched</strong></li>
-          <li>Optional <strong>+$50 SSD swap</strong> (you buy drive, I migrate all)</li>
+          <li>Optional <strong>+$50 SSD Upgrade add-on</strong> (you buy the drive, I clone &amp; fit it) — see Component Installs &amp; Upgrades below</li>
         </ul>
         <details class="spec-drawer">
           <summary>Specs &amp; honest limits</summary>
@@ -2909,6 +2998,35 @@
         </div>
       </div>
     </div>
+
+    <div class="sub-label" id="installs">Component Installs &amp; Upgrades</div>
+
+    <article class="bcard">
+      <div class="bcard-top">
+        <h3>You buy the part. I fit it.</h3>
+        <span class="bcard-badge" style="background:rgba(255,255,255,0.05);color:var(--text-2);border-color:var(--border);">Install Labor Only</span>
+      </div>
+      <p class="bcard-lead">I send you the exact purchase link for the right part — you order it in your own name, so the receipt and warranty stay yours — and I install it, set it up, and prove it working before you pay. Every price below is flat install labor, tax already included, never added on top.</p>
+      <div class="compare-rows">
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Memory (RAM) Install</span><span class="compare-val">$25</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Graphics Card Install</span><span class="compare-val">$40</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Air Cooler Install (new cooler)</span><span class="compare-val">$45</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Processor Install</span><span class="compare-val">$55</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Power Supply Install</span><span class="compare-val">$60</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">AIO Liquid Cooler Install (new cooler)</span><span class="compare-val">$65</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Case Swap (your parts moved into a new case)</span><span class="compare-val">$85</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">Motherboard Replacement (same platform)</span><span class="compare-val">$95</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">DDR5 Platform Jump (new processor, motherboard &amp; DDR5 memory together)</span><span class="compare-val">$110 flat</span></div></div>
+          <div class="compare-row"><div class="compare-row-top"><span class="compare-label">SSD Upgrade (clone your system onto your new drive &amp; fit it)</span><span class="compare-val">+$50 add-on</span></div></div>
+      </div>
+      <p class="bcard-lead" style="margin-top:14px;"><strong style="color:var(--text);">One visit, one teardown.</strong> Installing more than one part in the same visit? The biggest job is full price, every other install in that visit is half its listed price, and the labor total rounds up to the nearest $5. Example: graphics card ($40) + memory ($25) in one visit = $40 + $12.50 = $52.50, rounded up to $55 total. You shouldn't pay for the same teardown twice.</p>
+      <ul>
+        <li>Cooler prices cover fitting a brand-new cooler. If your existing cooler comes off and goes straight back on during a processor swap, that remount is already included in the processor price — no cooler charge.</li>
+        <li>Motherboard replacement and the DDR5 Platform Jump include help getting Windows re-activated afterward. A full clean Windows reinstall is a separate job — $79 flat (see Windows Upgrades).</li>
+        <li>Changing processor, motherboard, and memory to DDR5 all at once is the DDR5 Platform Jump at $110 flat — not the three jobs priced separately.</li>
+        <li>Not sure a part fits your PC? A $35 diagnostic checks compatibility first, and the $35 comes off any install you go ahead with.</li>
+      </ul>
+    </article>
 
     <!-- Gaming & Websites Strip -->
     <div class="bento-2" style="margin-top:16px;">
@@ -3104,6 +3222,11 @@
       <details class="faq-item">
         <summary>What are your honest limits?</summary>
         <div class="faq-body"><strong>Data Recovery ($129)</strong> starts with a free honest look and is <strong>$0 if no files can be recovered</strong>—physically clicking or dead drives need a specialist clean-room lab, and I'll tell you that up front. <strong>Locked Out ($75)</strong> is strictly for owners of the computer (verified with a written drop-off receipt).</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What if I need more than one part installed?</summary>
+        <div class="faq-body"><strong>One visit, one teardown:</strong> the biggest install is full price, every other install in the same visit is <strong>half its listed price</strong>, and the labor total <strong>rounds up to the nearest $5</strong>. Example: graphics card ($40) + memory ($25) in one visit = $40 + $12.50 = $52.50, rounded up to <strong>$55 total</strong>. See the full list under <a href="#installs" style="color:var(--emerald-bright);text-decoration:underline;">Component Installs &amp; Upgrades</a>.</div>
       </details>    </div>
   </div>
 </section>
