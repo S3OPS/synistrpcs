@@ -2469,22 +2469,18 @@
 <!-- ==================== NAVBAR ==================== -->
 <nav class="nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="brand" href="#top">
-      <span class="brand-mark">
-        <img src="https://synistrpcs.com/synistr-logo.png" alt="SYNISTR PCs logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#2bff7d;font-size:13px;font-family:JetBrains Mono,monospace;&quot;>S</span>';">
-      </span>
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="https://synistrpcs.com/synistr-logo.png" alt="SYNISTR PCs logo" onerror="this.style.display='none';"></span>
       <span>SYNISTR <span class="accent">PCs</span></span>
     </a>
-
-    <div class="nav-links" id="desktopNav">
-      <a href="#diagnostic">Diagnostic</a>
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home &amp; Repair</a>
+      <a href="gaming.html">Gaming PCs</a>
+      <a href="websites.html">Websites</a>
+      <a href="sponsor.html">Sponsor a Senior</a>
+      <a href="ewaste.html">E-Waste</a>
       <a href="pay.html">Pay</a>
     </div>
-
     <div class="nav-actions">
       <a class="btn-nav" href="tel:+12543246226" aria-label="Call (254) 324-6226">
         <span class="pulse-dot" aria-hidden="true"></span>
@@ -2497,19 +2493,13 @@
     </div>
   </div>
 </nav>
-
 <div class="mobile-drawer" id="mobileDrawer">
-  <a href="#diagnostic">Quick Diagnostic</a>
-  <a href="#services">Flat-Price Services</a>
-  <a href="#process">How It Works</a>
-  <a href="#about">About Pablo &amp; Reviews</a>
-  <a href="#faq">FAQ</a>
-  <a href="gaming.html">Gaming PCs</a>
-  <a href="websites.html">Local Websites</a>
+  <a href="index.html" class="active">Home &amp; Computer Repair</a>
+  <a href="gaming.html">Gaming PCs &amp; Builds</a>
+  <a href="websites.html">Websites for Local Businesses</a>
   <a href="sponsor.html">Sponsor a Senior</a>
   <a href="ewaste.html">E-Waste Pickup</a>
   <a href="pay.html">Pay Online</a>
-  <a href="#contact" style="color:var(--emerald-bright);border:none;padding-top:14px;">Get in Touch →</a>
 </div>
 
 <!-- ==================== HERO ==================== -->
@@ -3710,19 +3700,6 @@
     }, { threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
 
-    // Active nav link highlight
-    const navLinks = Array.from(document.querySelectorAll('#desktopNav a'));
-    const secObs = new IntersectionObserver((entries) => {
-      entries.forEach(en => {
-        if (en.isIntersecting) {
-          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
-        }
-      });
-    }, { rootMargin: '-35% 0px -55% 0px' });
-    ['diagnostic', 'services', 'process', 'about', 'faq'].forEach(id => {
-      const s = document.getElementById(id);
-      if (s) secObs.observe(s);
-    });
   } else {
     document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
   }
