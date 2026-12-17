@@ -9,20 +9,20 @@
 <link rel="apple-touch-icon" href="https://synistrpcs.com/synistr-logo.png">
 <meta name="theme-color" content="#050507">
 <title>Free E-Waste Pickup &amp; Drive Wiping | SYNISTR PCs — Whitney</title>
-<meta name="description" content="Free local e-waste pickup within 25 miles of Whitney &amp; Hillsboro, TX. Secure drive wiping, free file recovery on donated PCs, and community reuse.">
+<meta name="description" content="Free local e-waste pickup within 25 miles of Whitney &amp; Hillsboro, TX. Secure drive wiping, optional paid file backup or recovery booked before wiping donated PCs, and community reuse.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SYNISTR PCs">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://synistrpcs.com/ewaste.html">
 <meta property="og:title" content="Free E-Waste Pickup &amp; Drive Wiping | SYNISTR PCs — Whitney">
-<meta property="og:description" content="Free local e-waste pickup within 25 miles of Whitney &amp; Hillsboro, TX. Secure drive wiping, free file recovery on donated PCs, and community reuse.">
+<meta property="og:description" content="Free local e-waste pickup within 25 miles of Whitney &amp; Hillsboro, TX. Secure drive wiping, optional paid file backup or recovery booked before wiping donated PCs, and community reuse.">
 <meta property="og:image" content="https://synistrpcs.com/og-card.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="SYNISTR PCs — Flat-Rate Computer Repair, Gaming PCs &amp; Local Websites in Whitney &amp; Hillsboro, TX">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free E-Waste Pickup &amp; Drive Wiping | SYNISTR PCs — Whitney">
-<meta name="twitter:description" content="Free local e-waste pickup within 25 miles of Whitney &amp; Hillsboro, TX. Secure drive wiping, free file recovery on donated PCs, and community reuse.">
+<meta name="twitter:description" content="Free local e-waste pickup within 25 miles of Whitney &amp; Hillsboro, TX. Secure drive wiping, optional paid file backup or recovery booked before wiping donated PCs, and community reuse.">
 <meta name="twitter:image" content="https://synistrpcs.com/og-card.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -409,7 +409,7 @@
     {
       "@type": "Service",
       "name": "Free Local E-Waste Pickup, Drive Wiping & Community Reuse",
-      "description": "Free local pickup of old computers and electronics within 25 miles of Whitney & Hillsboro, TX, with secure drive wiping, free personal file recovery before wiping donated PCs, and local refurbishment.",
+      "description": "Free local pickup of old computers and electronics within 25 miles of Whitney & Hillsboro, TX, with secure drive wiping, optional paid file backup or recovery booked before wiping donated PCs, and local refurbishment.",
       "url": "https://synistrpcs.com/ewaste.html",
       "provider": {
         "@type": [
@@ -692,17 +692,17 @@
       </div>
     </div>
 
-    <!-- FREE FILE RECOVERY DISCLAIMER FOR DONATED PCs -->
-    <div class="recovery-disclaimer" role="note" aria-label="Free file recovery disclaimer for donated computers">
+    <!-- FILE BACKUP / RECOVERY NOTE FOR DONATED PCs -->
+    <div class="recovery-disclaimer" role="note" aria-label="File backup and recovery note for donated computers">
       <div class="recovery-icon" aria-hidden="true">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
       </div>
       <div>
         <h4>
           <span>Donating a PC that still has files you want to keep?</span>
-          <span class="bcard-badge sky">FREE FILE RECOVERY · $0</span>
+          <span class="bcard-badge sky">BOOK BEFORE THE WIPE</span>
         </h4>
-        <p><strong>Disclaimer &amp; Donor Promise:</strong> Any donated PC with personal information, photos, or documents you want to keep will have those files recovered and returned to you <strong>free of charge</strong> as a thank-you for donating the computer—before we securely wipe the drive. Just let me know at pickup.</p>
+        <p><strong>Want your files off first? Book it before the wipe:</strong> Tell me at pickup, before any wipe — photo and document backup is Never Lose Your Photos ($99 flat), and pulling files off a machine that won't boot is Data Recovery ($129 flat, free look first, no files no charge). Once a drive is wiped, the files are gone for good.</p>
       </div>
     </div>
   </div>
@@ -830,7 +830,7 @@
           <span class="mono" style="font-size:12.5px;color:var(--text-2);">Mon–Fri 8a–10p · Sat–Sun 10a–8p</span>
         </div>
         <div class="form-note">
-          <strong>Free File Recovery for Donated PCs:</strong> Still have photos or files on a computer you're donating? Mention it in your request—we'll recover and return your information <strong>free of charge</strong> before wiping the drive.
+          <strong>Files on a computer you're donating?</strong> Mention it in your request and book the backup or recovery before pickup — once the drive is wiped, nothing can be pulled back.
         </div>
       </div>
 
@@ -970,7 +970,7 @@
     const msg = document.getElementById('contactMsg');
     const shell = document.getElementById('contactShell');
     const feeNote = activeTown.far ? ' (Outside 25 mi — $20 travel charge)' : ' (Inside 25-mile free pickup zone)';
-    if (msg) msg.value = `E-Waste Pickup Items: ${listText}\nTown: ${activeTown.name}${feeNote}\nNeed files recovered from a donated PC (free)?: \nBest day/time: `;
+    if (msg) msg.value = `E-Waste Pickup Items: ${listText}\nTown: ${activeTown.name}${feeNote}\nNeed files off a donated PC? (Paid backup/recovery — book before any wipe): \nBest day/time: `;
     if (shell) {
       shell.scrollIntoView({ behavior: 'smooth', block: 'center' });
       shell.classList.add('highlight');
@@ -1099,7 +1099,7 @@
   /* ==================== INTERACTIVE HARDWARE LIFECYCLE ROUTER ==================== */
   const fateData = {
     working: [
-      { step: 'STAGE 01 · PRIVACY', title: 'Free File Return + Drive Wipe', desc: 'Need files off a donated PC? We recover and return them free of charge first, then securely wipe every sector clean.' },
+      { step: 'STAGE 01 · PRIVACY', title: 'Files Booked First + Drive Wipe', desc: 'Need files off a donated PC? Book the backup ($99) or recovery ($129, free look first) before the wipe — then every sector is securely wiped clean.' },
       { step: 'STAGE 02 · COMMUNITY FUNDED', title: 'Cleaned, Tuned & Upgraded', desc: 'Dust cleared, storage tested, fresh OS installed—with Sponsor a Senior funds covering SSD boosts when needed.' },
       { step: 'STAGE 03 · HILL COUNTY', title: 'Placed With a Neighbor', desc: 'Handed off to a local senior, student, or family in Whitney or Hillsboro who needs a reliable computer.' }
     ],
